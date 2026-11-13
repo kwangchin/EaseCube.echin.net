@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EaseCube — Learn to solve the Rubik&#x27;s Cube</title>
+    <meta name="description" content="Learn the Rubik&#x27;s Cube from your first solve to CFOP, Roux and ZZ. Type a scramble or colour your cube and see every step of the solution. On iPhone, iPad and Mac, offline and private." />
+    <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="alternate" hreflang="en" href="https://easecube.echin.net/index.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://easecube.echin.net/zh-Hant/index.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://easecube.echin.net/zh-Hans/index.html" />
+    <link rel="alternate" hreflang="ja" href="https://easecube.echin.net/ja/index.html" />
+    <link rel="alternate" hreflang="ko" href="https://easecube.echin.net/ko/index.html" />
+    <link rel="alternate" hreflang="es" href="https://easecube.echin.net/es/index.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://easecube.echin.net/pt-BR/index.html" />
+    <link rel="alternate" hreflang="x-default" href="https://easecube.echin.net/index.html" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <a class="brand" href="index.html"
+        ><img src="icon.png" alt="" />EaseCube</a
+      >
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <label class="language">
+        <span class="visually-hidden">Language</span>
+        <select onchange="location.href = this.value">
+          <option value="index.html" selected lang="en">English</option>
+          <option value="zh-Hant/index.html" lang="zh-Hant">繁體中文</option>
+          <option value="zh-Hans/index.html" lang="zh-Hans">简体中文</option>
+          <option value="ja/index.html" lang="ja">日本語</option>
+          <option value="ko/index.html" lang="ko">한국어</option>
+          <option value="es/index.html" lang="es">Español</option>
+          <option value="pt-BR/index.html" lang="pt-BR">Português (Brasil)</option>
+        </select>
+      </label>
+    </nav>
+    <main class="wide">
+      <div class="hero">
+        <img src="icon.png" alt="EaseCube app icon" />
+        <div>
+          <h1>EaseCube</h1>
+          <p>Learn to solve the cube, step by step</p>
+        </div>
+      </div>
+
+      <p>From your first solve to CFOP: lessons for the beginner's method and CFOP, every algorithm with a picture and playback, and a solver that shows the full solution for your own scramble. On iPhone, iPad and Mac.</p>
+      <p><a class="store" href="https://apps.apple.com/app/id6834292597">Download on the App Store</a></p>
+
+      <h2>Screenshots</h2>
+      <div class="device-tabs" role="tablist" aria-label="Device" hidden>
+        <button type="button" role="tab" id="iphone-tab" data-device="iphone" aria-controls="iphone-gallery">iPhone</button>
+        <button type="button" role="tab" id="ipad-tab" data-device="ipad" aria-controls="ipad-gallery">iPad</button>
+        <button type="button" role="tab" id="mac-tab" data-device="mac" aria-controls="mac-gallery">Mac</button>
+      </div>
+      <h3 class="device-heading" id="iphone-heading">iPhone</h3>
+      <div class="gallery" data-device="iphone" id="iphone-gallery" role="tabpanel" aria-labelledby="iphone-tab">
+        <figure>
+          <picture>
+            <source srcset="screenshots/iphone-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/iphone-solve-light.jpg" alt="EaseCube iPhone: The full CFOP solution for any scramble" loading="lazy" />
+          </picture>
+          <figcaption>The full CFOP solution for any scramble</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/iphone-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/iphone-learn-light.jpg" alt="EaseCube iPhone: Lessons from the beginner&#x27;s method to Roux and ZZ" loading="lazy" />
+          </picture>
+          <figcaption>Lessons from the beginner&#x27;s method to Roux and ZZ</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/iphone-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/iphone-algorithms-light.jpg" alt="EaseCube iPhone: Every algorithm with a picture and playback" loading="lazy" />
+          </picture>
+          <figcaption>Every algorithm with a picture and playback</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/iphone-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/iphone-lesson-light.jpg" alt="EaseCube iPhone: Lessons you can play on the cube" loading="lazy" />
+          </picture>
+          <figcaption>Lessons you can play on the cube</figcaption>
+        </figure>
+      </div>
+      <h3 class="device-heading" id="ipad-heading">iPad</h3>
+      <div class="gallery" data-device="ipad" id="ipad-gallery" role="tabpanel" aria-labelledby="ipad-tab">
+        <figure>
+          <picture>
+            <source srcset="screenshots/ipad-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/ipad-solve-light.jpg" alt="EaseCube iPad: The full CFOP solution for any scramble" loading="lazy" />
+          </picture>
+          <figcaption>The full CFOP solution for any scramble</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/ipad-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/ipad-learn-light.jpg" alt="EaseCube iPad: Lessons from the beginner&#x27;s method to Roux and ZZ" loading="lazy" />
+          </picture>
+          <figcaption>Lessons from the beginner&#x27;s method to Roux and ZZ</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/ipad-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/ipad-algorithms-light.jpg" alt="EaseCube iPad: Every algorithm with a picture and playback" loading="lazy" />
+          </picture>
+          <figcaption>Every algorithm with a picture and playback</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/ipad-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/ipad-lesson-light.jpg" alt="EaseCube iPad: Lessons you can play on the cube" loading="lazy" />
+          </picture>
+          <figcaption>Lessons you can play on the cube</figcaption>
+        </figure>
+      </div>
+      <h3 class="device-heading" id="mac-heading">Mac</h3>
+      <div class="gallery" data-device="mac" id="mac-gallery" role="tabpanel" aria-labelledby="mac-tab">
+        <figure>
+          <picture>
+            <source srcset="screenshots/mac-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/mac-solve-light.jpg" alt="EaseCube Mac: The full CFOP solution for any scramble" loading="lazy" />
+          </picture>
+          <figcaption>The full CFOP solution for any scramble</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/mac-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/mac-learn-light.jpg" alt="EaseCube Mac: Lessons from the beginner&#x27;s method to Roux and ZZ" loading="lazy" />
+          </picture>
+          <figcaption>Lessons from the beginner&#x27;s method to Roux and ZZ</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/mac-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/mac-algorithms-light.jpg" alt="EaseCube Mac: Every algorithm with a picture and playback" loading="lazy" />
+          </picture>
+          <figcaption>Every algorithm with a picture and playback</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="screenshots/mac-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="screenshots/mac-lesson-light.jpg" alt="EaseCube Mac: Lessons you can play on the cube" loading="lazy" />
+          </picture>
+          <figcaption>Lessons you can play on the cube</figcaption>
+        </figure>
+      </div>
+
+      <h2>What's inside</h2>
+      <ul class="features">
+        <li>
+          <h3>Solver</h3>
+          <p>Type a scramble, or colour in your cube by hand, and see the full CFOP solution: cross, F2L, OLL and PLL, played turn by turn.</p>
+        </li>
+        <li>
+          <h3>Lessons</h3>
+          <p>Start with the beginner's layer-by-layer method, then CFOP. Every algorithm in the lessons can be played on the cube.</p>
+        </li>
+        <li>
+          <h3>Algorithms</h3>
+          <p>F2L, 4LLL, OLL and PLL, grouped by shape, each with a picture of the case, the move count and playback.</p>
+        </li>
+        <li>
+          <h3>Timer</h3>
+          <p>Hold to start, 15-second inspection, +2 and DNF, best single, ao5 and ao12. Open any solve on the Solve page.</p>
+        </li>
+        <li>
+          <h3>For everyone</h3>
+          <p>Colour-blind-friendly letters, adjustable text size, VoiceOver labels and custom cube colours, in seven languages.</p>
+        </li>
+        <li>
+          <h3>Private</h3>
+          <p>No accounts, no ads, no tracking. Everything stays on your device, and the app works offline.</p>
+        </li>
+      </ul>
+
+      <h2>EaseCube Pro</h2>
+      <p>A one-time purchase that adds the camera scan, the Roux and ZZ lessons, COLL, ZBLL and CMLL algorithms, and ao100 and best averages in the timer. The beginner's method, CFOP and all settings stay free.</p>
+    </main>
+    <footer>
+      <a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a
+      ><a href="terms.html">Terms of Use</a>
+    </footer>
+
+    <dialog class="viewer" aria-label="Screenshot">
+      <button type="button" aria-label="Close">×</button>
+      <img alt="" />
+      <p></p>
+    </dialog>
+  </body>
+</html>

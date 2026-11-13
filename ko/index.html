@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EaseCube — 큐브 맞추는 법 배우기</title>
+    <meta name="description" content="처음 맞추기부터 CFOP, Roux, ZZ까지 큐브를 배워 보세요. 스크램블을 입력하거나 큐브에 색을 칠하면 풀이의 모든 단계를 볼 수 있습니다. iPhone, iPad, Mac에서 오프라인으로, 개인정보 걱정 없이 사용합니다." />
+    <link rel="icon" href="../favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="alternate" hreflang="en" href="https://easecube.echin.net/index.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://easecube.echin.net/zh-Hant/index.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://easecube.echin.net/zh-Hans/index.html" />
+    <link rel="alternate" hreflang="ja" href="https://easecube.echin.net/ja/index.html" />
+    <link rel="alternate" hreflang="ko" href="https://easecube.echin.net/ko/index.html" />
+    <link rel="alternate" hreflang="es" href="https://easecube.echin.net/es/index.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://easecube.echin.net/pt-BR/index.html" />
+    <link rel="alternate" hreflang="x-default" href="https://easecube.echin.net/index.html" />
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <a class="brand" href="index.html"
+        ><img src="../icon.png" alt="" />EaseCube</a
+      >
+      <a href="support.html">지원</a>
+      <a href="privacy.html">개인정보</a>
+      <a href="terms.html">약관</a>
+      <label class="language">
+        <span class="visually-hidden">언어</span>
+        <select onchange="location.href = this.value">
+          <option value="../index.html" lang="en">English</option>
+          <option value="../zh-Hant/index.html" lang="zh-Hant">繁體中文</option>
+          <option value="../zh-Hans/index.html" lang="zh-Hans">简体中文</option>
+          <option value="../ja/index.html" lang="ja">日本語</option>
+          <option value="../ko/index.html" selected lang="ko">한국어</option>
+          <option value="../es/index.html" lang="es">Español</option>
+          <option value="../pt-BR/index.html" lang="pt-BR">Português (Brasil)</option>
+        </select>
+      </label>
+    </nav>
+    <main class="wide">
+      <div class="hero">
+        <img src="../icon.png" alt="EaseCube 앱 아이콘" />
+        <div>
+          <h1>EaseCube</h1>
+          <p>한 단계씩 큐브 맞추는 법을 배웁니다</p>
+        </div>
+      </div>
+
+      <p>처음 맞추기부터 CFOP까지: 초보자 방법과 CFOP 강좌, 그림과 재생이 포함된 모든 공식, 그리고 직접 섞은 스크램블의 전체 풀이를 보여 주는 솔버를 제공합니다. iPhone, iPad, Mac에서 사용할 수 있습니다.</p>
+      <p><a class="store" href="https://apps.apple.com/app/id6834292597">App Store에서 다운로드</a></p>
+
+      <h2>스크린샷</h2>
+      <div class="device-tabs" role="tablist" aria-label="기기" hidden>
+        <button type="button" role="tab" id="iphone-tab" data-device="iphone" aria-controls="iphone-gallery">iPhone</button>
+        <button type="button" role="tab" id="ipad-tab" data-device="ipad" aria-controls="ipad-gallery">iPad</button>
+        <button type="button" role="tab" id="mac-tab" data-device="mac" aria-controls="mac-gallery">Mac</button>
+      </div>
+      <h3 class="device-heading" id="iphone-heading">iPhone</h3>
+      <div class="gallery" data-device="iphone" id="iphone-gallery" role="tabpanel" aria-labelledby="iphone-tab">
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-solve-light.jpg" alt="EaseCube iPhone: 어떤 스크램블이든 전체 CFOP 풀이" loading="lazy" />
+          </picture>
+          <figcaption>어떤 스크램블이든 전체 CFOP 풀이</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-learn-light.jpg" alt="EaseCube iPhone: 초보자 방법부터 Roux와 ZZ까지의 강좌" loading="lazy" />
+          </picture>
+          <figcaption>초보자 방법부터 Roux와 ZZ까지의 강좌</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-algorithms-light.jpg" alt="EaseCube iPhone: 그림과 재생이 포함된 모든 공식" loading="lazy" />
+          </picture>
+          <figcaption>그림과 재생이 포함된 모든 공식</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-lesson-light.jpg" alt="EaseCube iPhone: 과의 공식을 모두 재생할 수 있습니다" loading="lazy" />
+          </picture>
+          <figcaption>과의 공식을 모두 재생할 수 있습니다</figcaption>
+        </figure>
+      </div>
+      <h3 class="device-heading" id="ipad-heading">iPad</h3>
+      <div class="gallery" data-device="ipad" id="ipad-gallery" role="tabpanel" aria-labelledby="ipad-tab">
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-solve-light.jpg" alt="EaseCube iPad: 어떤 스크램블이든 전체 CFOP 풀이" loading="lazy" />
+          </picture>
+          <figcaption>어떤 스크램블이든 전체 CFOP 풀이</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-learn-light.jpg" alt="EaseCube iPad: 초보자 방법부터 Roux와 ZZ까지의 강좌" loading="lazy" />
+          </picture>
+          <figcaption>초보자 방법부터 Roux와 ZZ까지의 강좌</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-algorithms-light.jpg" alt="EaseCube iPad: 그림과 재생이 포함된 모든 공식" loading="lazy" />
+          </picture>
+          <figcaption>그림과 재생이 포함된 모든 공식</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-lesson-light.jpg" alt="EaseCube iPad: 과의 공식을 모두 재생할 수 있습니다" loading="lazy" />
+          </picture>
+          <figcaption>과의 공식을 모두 재생할 수 있습니다</figcaption>
+        </figure>
+      </div>
+      <h3 class="device-heading" id="mac-heading">Mac</h3>
+      <div class="gallery" data-device="mac" id="mac-gallery" role="tabpanel" aria-labelledby="mac-tab">
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-solve-light.jpg" alt="EaseCube Mac: 어떤 스크램블이든 전체 CFOP 풀이" loading="lazy" />
+          </picture>
+          <figcaption>어떤 스크램블이든 전체 CFOP 풀이</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-learn-light.jpg" alt="EaseCube Mac: 초보자 방법부터 Roux와 ZZ까지의 강좌" loading="lazy" />
+          </picture>
+          <figcaption>초보자 방법부터 Roux와 ZZ까지의 강좌</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-algorithms-light.jpg" alt="EaseCube Mac: 그림과 재생이 포함된 모든 공식" loading="lazy" />
+          </picture>
+          <figcaption>그림과 재생이 포함된 모든 공식</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-lesson-light.jpg" alt="EaseCube Mac: 과의 공식을 모두 재생할 수 있습니다" loading="lazy" />
+          </picture>
+          <figcaption>과의 공식을 모두 재생할 수 있습니다</figcaption>
+        </figure>
+      </div>
+
+      <h2>주요 기능</h2>
+      <ul class="features">
+        <li>
+          <h3>솔버</h3>
+          <p>스크램블을 입력하거나 큐브에 직접 색을 칠하면 크로스, F2L, OLL, PLL까지 전체 CFOP 풀이를 한 수씩 재생하며 볼 수 있습니다.</p>
+        </li>
+        <li>
+          <h3>강좌</h3>
+          <p>초보자용 층별 맞추기 방법으로 시작한 다음 CFOP를 배웁니다. 강좌의 모든 공식은 큐브에서 재생할 수 있습니다.</p>
+        </li>
+        <li>
+          <h3>공식</h3>
+          <p>F2L, 4LLL, OLL, PLL을 모양별로 묶었으며, 각 공식에 케이스 그림, 회전 수, 재생 기능이 있습니다.</p>
+        </li>
+        <li>
+          <h3>타이머</h3>
+          <p>길게 눌러 시작, 15초 인스펙션, +2와 DNF, 최고 단일 기록, ao5와 ao12를 지원합니다. 모든 기록은 풀이 페이지에서 열 수 있습니다.</p>
+        </li>
+        <li>
+          <h3>모두를 위해</h3>
+          <p>색각 이상을 고려한 문자 표시, 글자 크기 조절, VoiceOver 레이블, 사용자 지정 큐브 색상을 7개 언어로 제공합니다.</p>
+        </li>
+        <li>
+          <h3>개인정보 보호</h3>
+          <p>계정도, 광고도, 추적도 없습니다. 모든 데이터는 기기에만 남으며, 앱은 오프라인에서도 작동합니다.</p>
+        </li>
+      </ul>
+
+      <h2>EaseCube Pro</h2>
+      <p>한 번 구매하면 카메라 스캔, Roux와 ZZ 강좌, COLL·ZBLL·CMLL 공식, 타이머의 ao100과 최고 평균 기록이 추가됩니다. 초보자 방법, CFOP, 모든 설정은 계속 무료입니다.</p>
+    </main>
+    <footer>
+      <a href="support.html">지원</a><a href="privacy.html">개인정보 처리방침</a
+      ><a href="terms.html">이용 약관</a>
+    </footer>
+
+    <dialog class="viewer" aria-label="스크린샷">
+      <button type="button" aria-label="닫기">×</button>
+      <img alt="" />
+      <p></p>
+    </dialog>
+  </body>
+</html>

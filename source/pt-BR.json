@@ -1,0 +1,296 @@
+{
+ "language": "Idioma",
+ "nav": {
+  "support": "Suporte",
+  "privacy": "Privacidade",
+  "terms": "Termos"
+ },
+ "footer": {
+  "privacy": "Política de Privacidade",
+  "terms": "Termos de Uso"
+ },
+ "title": "EaseCube — Aprenda a resolver o cubo mágico",
+ "description": "Aprenda o cubo mágico da sua primeira resolução até CFOP, Roux e ZZ. Digite um embaralhamento ou pinte o seu cubo e veja cada passo da solução. No iPhone, iPad e Mac, offline e com privacidade.",
+ "iconAlt": "Ícone do app EaseCube",
+ "tagline": "Aprenda a resolver o cubo, passo a passo",
+ "intro": "Da sua primeira resolução até CFOP: aulas do método para iniciantes e de CFOP, todos os algoritmos com imagem e reprodução, e um solucionador que mostra a solução completa do seu próprio embaralhamento. No iPhone, iPad e Mac.",
+ "store": "Baixar na App Store",
+ "screenshotsHeading": "Capturas de tela",
+ "device": "Dispositivo",
+ "viewer": "Captura de tela",
+ "close": "Fechar",
+ "screenshots": [
+  [
+   "solve",
+   "A solução CFOP completa para qualquer embaralhamento"
+  ],
+  [
+   "learn",
+   "Aulas do método para iniciantes até Roux e ZZ"
+  ],
+  [
+   "algorithms",
+   "Todos os algoritmos com imagem e reprodução"
+  ],
+  [
+   "lesson",
+   "Aulas com cada algoritmo reproduzível"
+  ]
+ ],
+ "featuresHeading": "O que tem dentro",
+ "features": [
+  [
+   "Solucionador",
+   "Digite um embaralhamento ou pinte o seu cubo à mão e veja a solução CFOP completa: cruz, F2L, OLL e PLL, reproduzida giro a giro."
+  ],
+  [
+   "Aulas",
+   "Comece com o método de camadas para iniciantes e depois passe para o CFOP. Todos os algoritmos das aulas podem ser reproduzidos no cubo."
+  ],
+  [
+   "Algoritmos",
+   "F2L, 4LLL, OLL e PLL, agrupados por formato, cada um com uma imagem do caso, o número de movimentos e a reprodução."
+  ],
+  [
+   "Cronômetro",
+   "Segure para começar, inspeção de 15 segundos, +2 e DNF, melhor tempo único, ao5 e ao12. Abra qualquer resolução na aba Resolver."
+  ],
+  [
+   "Para todos",
+   "Letras acessíveis para daltônicos, tamanho de texto ajustável, rótulos do VoiceOver e cores de cubo personalizadas, em sete idiomas."
+  ],
+  [
+   "Privado",
+   "Sem contas, sem anúncios, sem rastreamento. Tudo fica no seu dispositivo, e o app funciona offline."
+  ]
+ ],
+ "pro": "Uma compra única que adiciona o escaneamento com a câmera, as aulas de Roux e ZZ, os algoritmos COLL, ZBLL e CMLL, e o ao100 e as melhores médias no cronômetro. O método para iniciantes, o CFOP e todos os ajustes continuam gratuitos.",
+ "support": {
+  "title": "Suporte do EaseCube",
+  "heading": "Suporte",
+  "blocks": [
+   [
+    "h2",
+    "Primeiros passos"
+   ],
+   [
+    "ol",
+    [
+     "Abra a aba <strong>Resolver</strong>.",
+     "Digite o seu embaralhamento ou toque em <strong>Pintar à mão</strong> e pinte o seu cubo.",
+     "Toque em <strong>Resolver cubo</strong> e acompanhe a solução passo a passo."
+    ]
+   ],
+   [
+    "h2",
+    "Perguntas frequentes"
+   ],
+   [
+    "h3",
+    "A solução não corresponde ao meu cubo."
+   ],
+   [
+    "p",
+    "Verifique como você segurou o cubo ao embaralhar. Escolha a opção correspondente em <strong>Orientação ao embaralhar</strong> na aba Resolver (por exemplo, branco em cima e verde na frente). Se o seu cubo tiver cores diferentes, defina-as em Ajustes → <strong>Cores do cubo</strong>."
+   ],
+   [
+    "h3",
+    "Ao pintar à mão, aparece que o cubo não é válido."
+   ],
+   [
+    "p",
+    "A mensagem indica o problema, como uma peça que aparece duas vezes ou uma cor com adesivos demais. As peças destacadas são as que você deve verificar."
+   ],
+   [
+    "h3",
+    "O escaneamento com a câmera não começa."
+   ],
+   [
+    "p",
+    "O escaneamento precisa do EaseCube Pro e de acesso à câmera. Se você desativou o acesso à câmera, abra Ajustes → EaseCube no seu dispositivo e permita a câmera. Pintar à mão sempre funciona sem a câmera."
+   ],
+   [
+    "h3",
+    "Como restauro minha compra do Pro?"
+   ],
+   [
+    "p",
+    "Ajustes → EaseCube Pro → <strong>Restaurar compras</strong>, com a sessão iniciada na Apple Account que fez a compra."
+   ],
+   [
+    "h3",
+    "Como mudo o idioma?"
+   ],
+   [
+    "p",
+    "Ajustes → <strong>Idioma</strong>. O EaseCube está disponível em inglês, chinês tradicional, chinês simplificado, japonês, coreano, espanhol e português do Brasil. As aulas seguem o idioma que você escolher."
+   ],
+   [
+    "h3",
+    "Onde meus tempos ficam guardados?"
+   ],
+   [
+    "p",
+    "Somente no seu dispositivo. Para removê-los, use Ajustes → <strong>Apagar todos os tempos</strong>."
+   ],
+   [
+    "h2",
+    "Contato"
+   ],
+   [
+    "p",
+    "Envie um e-mail para <a href=\"mailto:chin@echin.net\">chin@echin.net</a> com o modelo do seu dispositivo, o embaralhamento, se houver, e o que você estava fazendo. Você também pode usar <strong>Enviar feedback</strong> nos Ajustes."
+   ]
+  ]
+ },
+ "privacy": {
+  "title": "Política de Privacidade do EaseCube",
+  "heading": "Política de Privacidade",
+  "updated": "Última atualização: 13 de novembro de 2026",
+  "blocks": [
+   [
+    "p",
+    "O EaseCube foi feito para funcionar sem coletar nada sobre você. Não há contas nem servidores do EaseCube, e não conseguimos ver como você usa o app."
+   ],
+   [
+    "h2",
+    "O que coletamos"
+   ],
+   [
+    "p",
+    "Nada. O EaseCube não coleta, vende nem compartilha dados pessoais, não usa análises nem publicidade e não rastreia você entre apps ou sites."
+   ],
+   [
+    "h2",
+    "Onde seus dados ficam guardados"
+   ],
+   [
+    "ul",
+    [
+     "Seus ajustes, seu progresso nas aulas e seus tempos de resolução são salvos somente no seu dispositivo.",
+     "Eles não são sincronizados nem enviados para lugar nenhum. Apagar o app os remove."
+    ]
+   ],
+   [
+    "h2",
+    "Câmera"
+   ],
+   [
+    "p",
+    "Se você usar o escaneamento com a câmera, o EaseCube lê as cores do cubo a partir da imagem da câmera no seu dispositivo. As imagens nunca são salvas, enviadas ou compartilhadas. O app pede permissão para usar a câmera na primeira vez, e você pode desativá-la a qualquer momento nos Ajustes do seu dispositivo."
+   ],
+   [
+    "h2",
+    "Compras"
+   ],
+   [
+    "p",
+    "O EaseCube Pro é comprado por meio da Apple. O app verifica sua compra com o StoreKit da Apple no seu dispositivo. Não recebemos seus dados de pagamento nem as informações da sua Apple Account."
+   ],
+   [
+    "h2",
+    "O que se conecta à internet"
+   ],
+   [
+    "ul",
+    [
+     "O próprio EaseCube não faz nenhuma solicitação de rede.",
+     "As compras e Restaurar compras são processadas pela App Store da Apple.",
+     "<strong>Avaliar o EaseCube</strong> abre a App Store e <strong>Enviar feedback</strong> abre o seu app de e-mail; nada é enviado a menos que você envie."
+    ]
+   ],
+   [
+    "h2",
+    "Crianças"
+   ],
+   [
+    "p",
+    "O EaseCube é adequado para todas as idades e não coleta nada de ninguém, incluindo crianças."
+   ],
+   [
+    "h2",
+    "Como apagar seus dados"
+   ],
+   [
+    "ul",
+    [
+     "Ajustes → <strong>Apagar todos os tempos</strong> remove o seu histórico de resoluções.",
+     "Ajustes → <strong>Redefinir todos os ajustes</strong> e <strong>Redefinir progresso das aulas</strong> removem o restante.",
+     "Apagar o app remove tudo o que ele armazenou."
+    ]
+   ],
+   [
+    "h2",
+    "Alterações e contato"
+   ],
+   [
+    "p",
+    "Atualizaremos esta página se algo mudar, com uma nova data no topo. Envie suas dúvidas para <a href=\"mailto:chin@echin.net\">chin@echin.net</a> ou pela <a href=\"support.html\">página de suporte</a>. O uso do app também é regido pelos <a href=\"terms.html\">Termos de Uso</a>."
+   ]
+  ]
+ },
+ "terms": {
+  "title": "Termos de Uso do EaseCube",
+  "heading": "Termos de Uso",
+  "updated": "Última atualização: 13 de novembro de 2026",
+  "blocks": [
+   [
+    "p",
+    "Estes termos se aplicam ao seu uso do app EaseCube no iPhone, iPad e Mac. Ao baixar ou usar o EaseCube, você concorda com eles."
+   ],
+   [
+    "p",
+    "O EaseCube é licenciado para você nos termos do <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Contrato de Licença de Usuário Final de Aplicativo Licenciado</a> da Apple (o \"EULA Padrão\"). Estes termos acrescentam detalhes específicos do EaseCube. Quando forem diferentes, prevalece o EULA Padrão."
+   ],
+   [
+    "h2",
+    "Uso do EaseCube"
+   ],
+   [
+    "ul",
+    [
+     "O EaseCube serve para aprender e praticar o cubo mágico: aulas, algoritmos, um solucionador e um cronômetro.",
+     "As soluções e os algoritmos são gerados e verificados pelo app, mas sempre confirme no seu próprio cubo; não podemos garantir que todas as soluções sirvam para todos os cubos ou regras de competição."
+    ]
+   ],
+   [
+    "h2",
+    "EaseCube Pro"
+   ],
+   [
+    "ul",
+    [
+     "O EaseCube Pro é uma compra única e não consumível que desbloqueia recursos extras. Não há assinatura.",
+     "O pagamento é cobrado na sua Apple Account quando você confirma a compra. O preço é exibido no app antes da compra.",
+     "Restaurar compras disponibiliza o Pro nos seus outros dispositivos com a sessão iniciada na mesma Apple Account.",
+     "Os reembolsos são processados pela Apple. Solicite um em <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.",
+     "O método para iniciantes, o CFOP, o solucionador, as estatísticas básicas do cronômetro e todos os ajustes continuam gratuitos."
+    ]
+   ],
+   [
+    "h2",
+    "Alterações no app"
+   ],
+   [
+    "p",
+    "Podemos adicionar, alterar ou remover recursos em atualizações. Se uma alteração afetar o que o Pro inclui, vamos descrevê-la nas notas de versão do app."
+   ],
+   [
+    "h2",
+    "Ausência de garantia e limitação de responsabilidade"
+   ],
+   [
+    "p",
+    "O EaseCube é fornecido \"no estado em que se encontra\". Na medida permitida pela lei, não garantimos que ele estará livre de erros ou sempre disponível, e não nos responsabilizamos por perdas indiretas decorrentes do seu uso. Nada nestes termos limita os direitos que você tem pela legislação de defesa do consumidor e que não podem ser excluídos. O EULA Padrão estabelece estes termos na íntegra."
+   ],
+   [
+    "h2",
+    "Alterações e contato"
+   ],
+   [
+    "p",
+    "Atualizaremos esta página se estes termos mudarem, com uma nova data no topo. Envie suas dúvidas pela <a href=\"support.html\">página de suporte</a>."
+   ]
+  ]
+ }
+}

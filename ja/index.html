@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EaseCube — ルービックキューブの解き方を学ぶ</title>
+    <meta name="description" content="初めての完成から CFOP、Roux、ZZ まで、ルービックキューブを学べます。スクランブルを入力するかキューブに色を塗ると、解法のすべてのステップが表示されます。iPhone、iPad、Mac に対応し、オフラインで使え、プライバシーも守られます。" />
+    <link rel="icon" href="../favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="alternate" hreflang="en" href="https://easecube.echin.net/index.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://easecube.echin.net/zh-Hant/index.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://easecube.echin.net/zh-Hans/index.html" />
+    <link rel="alternate" hreflang="ja" href="https://easecube.echin.net/ja/index.html" />
+    <link rel="alternate" hreflang="ko" href="https://easecube.echin.net/ko/index.html" />
+    <link rel="alternate" hreflang="es" href="https://easecube.echin.net/es/index.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://easecube.echin.net/pt-BR/index.html" />
+    <link rel="alternate" hreflang="x-default" href="https://easecube.echin.net/index.html" />
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <a class="brand" href="index.html"
+        ><img src="../icon.png" alt="" />EaseCube</a
+      >
+      <a href="support.html">サポート</a>
+      <a href="privacy.html">プライバシー</a>
+      <a href="terms.html">利用規約</a>
+      <label class="language">
+        <span class="visually-hidden">言語</span>
+        <select onchange="location.href = this.value">
+          <option value="../index.html" lang="en">English</option>
+          <option value="../zh-Hant/index.html" lang="zh-Hant">繁體中文</option>
+          <option value="../zh-Hans/index.html" lang="zh-Hans">简体中文</option>
+          <option value="../ja/index.html" selected lang="ja">日本語</option>
+          <option value="../ko/index.html" lang="ko">한국어</option>
+          <option value="../es/index.html" lang="es">Español</option>
+          <option value="../pt-BR/index.html" lang="pt-BR">Português (Brasil)</option>
+        </select>
+      </label>
+    </nav>
+    <main class="wide">
+      <div class="hero">
+        <img src="../icon.png" alt="EaseCube のアプリアイコン" />
+        <div>
+          <h1>EaseCube</h1>
+          <p>ルービックキューブの解き方を、一歩ずつ</p>
+        </div>
+      </div>
+
+      <p>初めての完成から CFOP まで：初心者向け解法と CFOP のレッスン、図と再生付きのすべての手順、そして自分のスクランブルに対する完全な解法を表示するソルバーを備えています。iPhone、iPad、Mac に対応しています。</p>
+      <p><a class="store" href="https://apps.apple.com/app/id6834292597">App Store からダウンロード</a></p>
+
+      <h2>スクリーンショット</h2>
+      <div class="device-tabs" role="tablist" aria-label="デバイス" hidden>
+        <button type="button" role="tab" id="iphone-tab" data-device="iphone" aria-controls="iphone-gallery">iPhone</button>
+        <button type="button" role="tab" id="ipad-tab" data-device="ipad" aria-controls="ipad-gallery">iPad</button>
+        <button type="button" role="tab" id="mac-tab" data-device="mac" aria-controls="mac-gallery">Mac</button>
+      </div>
+      <h3 class="device-heading" id="iphone-heading">iPhone</h3>
+      <div class="gallery" data-device="iphone" id="iphone-gallery" role="tabpanel" aria-labelledby="iphone-tab">
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-solve-light.jpg" alt="EaseCube iPhone: どんなスクランブルにも完全な CFOP 解法" loading="lazy" />
+          </picture>
+          <figcaption>どんなスクランブルにも完全な CFOP 解法</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-learn-light.jpg" alt="EaseCube iPhone: 初心者向け解法から Roux、ZZ までのレッスン" loading="lazy" />
+          </picture>
+          <figcaption>初心者向け解法から Roux、ZZ までのレッスン</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-algorithms-light.jpg" alt="EaseCube iPhone: すべての手順に図と再生" loading="lazy" />
+          </picture>
+          <figcaption>すべての手順に図と再生</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-lesson-light.jpg" alt="EaseCube iPhone: 課の手順はすべて再生できます" loading="lazy" />
+          </picture>
+          <figcaption>課の手順はすべて再生できます</figcaption>
+        </figure>
+      </div>
+      <h3 class="device-heading" id="ipad-heading">iPad</h3>
+      <div class="gallery" data-device="ipad" id="ipad-gallery" role="tabpanel" aria-labelledby="ipad-tab">
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-solve-light.jpg" alt="EaseCube iPad: どんなスクランブルにも完全な CFOP 解法" loading="lazy" />
+          </picture>
+          <figcaption>どんなスクランブルにも完全な CFOP 解法</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-learn-light.jpg" alt="EaseCube iPad: 初心者向け解法から Roux、ZZ までのレッスン" loading="lazy" />
+          </picture>
+          <figcaption>初心者向け解法から Roux、ZZ までのレッスン</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-algorithms-light.jpg" alt="EaseCube iPad: すべての手順に図と再生" loading="lazy" />
+          </picture>
+          <figcaption>すべての手順に図と再生</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-lesson-light.jpg" alt="EaseCube iPad: 課の手順はすべて再生できます" loading="lazy" />
+          </picture>
+          <figcaption>課の手順はすべて再生できます</figcaption>
+        </figure>
+      </div>
+      <h3 class="device-heading" id="mac-heading">Mac</h3>
+      <div class="gallery" data-device="mac" id="mac-gallery" role="tabpanel" aria-labelledby="mac-tab">
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-solve-light.jpg" alt="EaseCube Mac: どんなスクランブルにも完全な CFOP 解法" loading="lazy" />
+          </picture>
+          <figcaption>どんなスクランブルにも完全な CFOP 解法</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-learn-light.jpg" alt="EaseCube Mac: 初心者向け解法から Roux、ZZ までのレッスン" loading="lazy" />
+          </picture>
+          <figcaption>初心者向け解法から Roux、ZZ までのレッスン</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-algorithms-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-algorithms-light.jpg" alt="EaseCube Mac: すべての手順に図と再生" loading="lazy" />
+          </picture>
+          <figcaption>すべての手順に図と再生</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-lesson-light.jpg" alt="EaseCube Mac: 課の手順はすべて再生できます" loading="lazy" />
+          </picture>
+          <figcaption>課の手順はすべて再生できます</figcaption>
+        </figure>
+      </div>
+
+      <h2>主な機能</h2>
+      <ul class="features">
+        <li>
+          <h3>ソルバー</h3>
+          <p>スクランブルを入力するか、キューブに手で色を塗ると、クロス、F2L、OLL、PLL まで完全な CFOP 解法が表示され、1 手ずつ再生できます。</p>
+        </li>
+        <li>
+          <h3>レッスン</h3>
+          <p>初心者向けの LBL（層ごとの）解法から始めて、次に CFOP を学びます。レッスン内のすべての手順はキューブ上で再生できます。</p>
+        </li>
+        <li>
+          <h3>手順</h3>
+          <p>F2L、4LLL、OLL、PLL を形ごとにまとめ、それぞれにケースの図、手数、再生を用意しています。</p>
+        </li>
+        <li>
+          <h3>タイマー</h3>
+          <p>長押しでスタート、15 秒のインスペクション、+2 と DNF、ベストシングル、ao5、ao12 に対応しています。どの記録も「解法」ページで開けます。</p>
+        </li>
+        <li>
+          <h3>すべての人に</h3>
+          <p>色覚に配慮した文字表示、文字サイズの調整、VoiceOver ラベル、キューブの配色のカスタマイズに対応し、7 つの言語で利用できます。</p>
+        </li>
+        <li>
+          <h3>プライバシー</h3>
+          <p>アカウント不要、広告なし、トラッキングなし。すべてのデータはデバイス内にとどまり、アプリはオフラインで動作します。</p>
+        </li>
+      </ul>
+
+      <h2>EaseCube Pro</h2>
+      <p>1 回の購入で、カメラスキャン、Roux と ZZ のレッスン、COLL、ZBLL、CMLL の手順、タイマーの ao100 とベスト平均が追加されます。初心者向け解法、CFOP、すべての設定は引き続き無料です。</p>
+    </main>
+    <footer>
+      <a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a
+      ><a href="terms.html">利用規約</a>
+    </footer>
+
+    <dialog class="viewer" aria-label="スクリーンショット">
+      <button type="button" aria-label="閉じる">×</button>
+      <img alt="" />
+      <p></p>
+    </dialog>
+  </body>
+</html>

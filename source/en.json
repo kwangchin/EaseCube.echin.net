@@ -1,0 +1,296 @@
+{
+ "language": "Language",
+ "nav": {
+  "support": "Support",
+  "privacy": "Privacy",
+  "terms": "Terms"
+ },
+ "footer": {
+  "privacy": "Privacy Policy",
+  "terms": "Terms of Use"
+ },
+ "title": "EaseCube — Learn to solve the Rubik's Cube",
+ "description": "Learn the Rubik's Cube from your first solve to CFOP, Roux and ZZ. Type a scramble or colour your cube and see every step of the solution. On iPhone, iPad and Mac, offline and private.",
+ "iconAlt": "EaseCube app icon",
+ "tagline": "Learn to solve the cube, step by step",
+ "intro": "From your first solve to CFOP: lessons for the beginner's method and CFOP, every algorithm with a picture and playback, and a solver that shows the full solution for your own scramble. On iPhone, iPad and Mac.",
+ "store": "Download on the App Store",
+ "screenshotsHeading": "Screenshots",
+ "device": "Device",
+ "viewer": "Screenshot",
+ "close": "Close",
+ "screenshots": [
+  [
+   "solve",
+   "The full CFOP solution for any scramble"
+  ],
+  [
+   "learn",
+   "Lessons from the beginner's method to Roux and ZZ"
+  ],
+  [
+   "algorithms",
+   "Every algorithm with a picture and playback"
+  ],
+  [
+   "lesson",
+   "Lessons you can play on the cube"
+  ]
+ ],
+ "featuresHeading": "What's inside",
+ "features": [
+  [
+   "Solver",
+   "Type a scramble, or colour in your cube by hand, and see the full CFOP solution: cross, F2L, OLL and PLL, played turn by turn."
+  ],
+  [
+   "Lessons",
+   "Start with the beginner's layer-by-layer method, then CFOP. Every algorithm in the lessons can be played on the cube."
+  ],
+  [
+   "Algorithms",
+   "F2L, 4LLL, OLL and PLL, grouped by shape, each with a picture of the case, the move count and playback."
+  ],
+  [
+   "Timer",
+   "Hold to start, 15-second inspection, +2 and DNF, best single, ao5 and ao12. Open any solve on the Solve page."
+  ],
+  [
+   "For everyone",
+   "Colour-blind-friendly letters, adjustable text size, VoiceOver labels and custom cube colours, in seven languages."
+  ],
+  [
+   "Private",
+   "No accounts, no ads, no tracking. Everything stays on your device, and the app works offline."
+  ]
+ ],
+ "pro": "A one-time purchase that adds the camera scan, the Roux and ZZ lessons, COLL, ZBLL and CMLL algorithms, and ao100 and best averages in the timer. The beginner's method, CFOP and all settings stay free.",
+ "support": {
+  "title": "EaseCube Support",
+  "heading": "Support",
+  "blocks": [
+   [
+    "h2",
+    "Getting started"
+   ],
+   [
+    "ol",
+    [
+     "Open the <strong>Solve</strong> tab.",
+     "Type your scramble, or tap <strong>Colour by hand</strong> and colour in your cube.",
+     "Tap <strong>Solve Cube</strong> and step through the solution."
+    ]
+   ],
+   [
+    "h2",
+    "Common questions"
+   ],
+   [
+    "h3",
+    "The solution doesn't match my cube."
+   ],
+   [
+    "p",
+    "Check how you held the cube while scrambling. Choose the matching option under <strong>Holding while scrambling</strong> on the Solve tab (for example white on top, green in front). If your cube has different colours, set them in Settings → <strong>Cube colours</strong>."
+   ],
+   [
+    "h3",
+    "Colouring by hand says the cube isn't valid."
+   ],
+   [
+    "p",
+    "The message names the problem, such as a piece that appears twice or a colour with too many stickers. The pieces it outlines are the ones to check."
+   ],
+   [
+    "h3",
+    "The camera scan doesn't start."
+   ],
+   [
+    "p",
+    "The scan needs EaseCube Pro and camera access. If you turned camera access off, open your device's Settings → EaseCube and allow the camera. Colouring by hand always works without the camera."
+   ],
+   [
+    "h3",
+    "How do I restore my Pro purchase?"
+   ],
+   [
+    "p",
+    "Settings → EaseCube Pro → <strong>Restore Purchases</strong>, signed in with the Apple Account that bought it."
+   ],
+   [
+    "h3",
+    "How do I change the language?"
+   ],
+   [
+    "p",
+    "Settings → <strong>Language</strong>. EaseCube is available in English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Spanish and Brazilian Portuguese. Lessons follow the language you choose."
+   ],
+   [
+    "h3",
+    "Where are my times kept?"
+   ],
+   [
+    "p",
+    "On your device only. To remove them, use Settings → <strong>Delete All Times</strong>."
+   ],
+   [
+    "h2",
+    "Contact"
+   ],
+   [
+    "p",
+    "Email <a href=\"mailto:chin@echin.net\">chin@echin.net</a> with your device model, the scramble if there is one, and what you were doing. You can also use <strong>Send Feedback</strong> in Settings."
+   ]
+  ]
+ },
+ "privacy": {
+  "title": "EaseCube Privacy Policy",
+  "heading": "Privacy Policy",
+  "updated": "Last updated: 13 November 2026",
+  "blocks": [
+   [
+    "p",
+    "EaseCube is built to work without collecting anything about you. There are no accounts and no EaseCube servers, and we can't see how you use the app."
+   ],
+   [
+    "h2",
+    "What we collect"
+   ],
+   [
+    "p",
+    "Nothing. EaseCube doesn't collect, sell or share personal data, doesn't use analytics or advertising, and doesn't track you across apps or websites."
+   ],
+   [
+    "h2",
+    "Where your data is kept"
+   ],
+   [
+    "ul",
+    [
+     "Your settings, lesson progress and solve times are saved on your device only.",
+     "They aren't synced or uploaded anywhere. Deleting the app removes them."
+    ]
+   ],
+   [
+    "h2",
+    "Camera"
+   ],
+   [
+    "p",
+    "If you use the camera scan, EaseCube reads the colours of the cube from the camera picture on your device. Pictures are never saved, uploaded or shared. The app asks for camera permission the first time, and you can turn it off at any time in your device's Settings."
+   ],
+   [
+    "h2",
+    "Purchases"
+   ],
+   [
+    "p",
+    "EaseCube Pro is bought through Apple. The app checks your purchase with Apple's StoreKit on your device. We don't receive your payment details or your Apple Account information."
+   ],
+   [
+    "h2",
+    "Things that reach the internet"
+   ],
+   [
+    "ul",
+    [
+     "EaseCube itself makes no network requests.",
+     "Purchases and Restore Purchases are handled by Apple's App Store.",
+     "<strong>Rate EaseCube</strong> opens the App Store, and <strong>Send Feedback</strong> opens your email app; nothing is sent unless you send it."
+    ]
+   ],
+   [
+    "h2",
+    "Children"
+   ],
+   [
+    "p",
+    "EaseCube is suitable for all ages and collects nothing from anyone, including children."
+   ],
+   [
+    "h2",
+    "Deleting your data"
+   ],
+   [
+    "ul",
+    [
+     "Settings → <strong>Delete All Times</strong> removes your solve history.",
+     "Settings → <strong>Reset All Settings</strong> and <strong>Reset Lesson Progress</strong> remove the rest.",
+     "Deleting the app removes everything it stored."
+    ]
+   ],
+   [
+    "h2",
+    "Changes and contact"
+   ],
+   [
+    "p",
+    "We'll update this page if anything changes, with a new date at the top. Questions are welcome at <a href=\"mailto:chin@echin.net\">chin@echin.net</a> or through the <a href=\"support.html\">support page</a>. Use of the app is also covered by the <a href=\"terms.html\">Terms of Use</a>."
+   ]
+  ]
+ },
+ "terms": {
+  "title": "EaseCube Terms of Use",
+  "heading": "Terms of Use",
+  "updated": "Last updated: 13 November 2026",
+  "blocks": [
+   [
+    "p",
+    "These terms cover your use of the EaseCube app on iPhone, iPad and Mac. By downloading or using EaseCube you agree to them."
+   ],
+   [
+    "p",
+    "EaseCube is licensed to you under Apple's <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Licensed Application End User License Agreement</a> (the \"Standard EULA\"). These terms add details specific to EaseCube. Where they differ, the Standard EULA applies."
+   ],
+   [
+    "h2",
+    "Using EaseCube"
+   ],
+   [
+    "ul",
+    [
+     "EaseCube is for learning and practising the Rubik's Cube: lessons, algorithms, a solver and a timer.",
+     "Solutions and algorithms are generated and checked by the app, but always confirm on your own cube; we can't guarantee every solution suits every cube or competition rule."
+    ]
+   ],
+   [
+    "h2",
+    "EaseCube Pro"
+   ],
+   [
+    "ul",
+    [
+     "EaseCube Pro is a one-time, non-consumable purchase that unlocks extra features. There is no subscription.",
+     "Payment is charged to your Apple Account when you confirm the purchase. The price is shown in the app before you buy.",
+     "Restore Purchases makes Pro available on your other devices signed in with the same Apple Account.",
+     "Refunds are handled by Apple. Request one at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.",
+     "The beginner's method, CFOP, the solver, the timer's basic statistics and all settings stay free."
+    ]
+   ],
+   [
+    "h2",
+    "Changes to the app"
+   ],
+   [
+    "p",
+    "We may add, change or remove features in updates. If a change affects what Pro includes, we'll describe it in the app's release notes."
+   ],
+   [
+    "h2",
+    "No warranty and limits of liability"
+   ],
+   [
+    "p",
+    "EaseCube is provided \"as is\". To the extent the law allows, we don't guarantee it will be error-free or always available, and we aren't liable for indirect losses from using it. Nothing in these terms limits rights you have under consumer law that can't be excluded. The Standard EULA sets out these terms in full."
+   ],
+   [
+    "h2",
+    "Changes and contact"
+   ],
+   [
+    "p",
+    "We'll update this page if these terms change, with a new date at the top. Questions are welcome through the <a href=\"support.html\">support page</a>."
+   ]
+  ]
+ }
+}
