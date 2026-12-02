@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>EaseCube — 學會解魔術方塊</title>
-    <meta name="description" content="從第一次復原到 CFOP、Roux 與 ZZ，一步步學會魔術方塊。輸入打亂公式或為魔術方塊上色，就能看到解法的每一步。支援 iPhone、iPad 與 Mac，可離線使用，保護隱私。" />
+    <meta name="description" content="從第一次復原到 CFOP、Roux 與 ZZ，一步步學會魔術方塊。任何打亂都能看到一步步的解法、練習公式，還能用 GAN 或 Giiker 智能魔方計時。支援 iPhone、iPad 與 Mac，可離線使用、注重隱私。" />
     <link rel="icon" href="../favicon.png" />
     <link rel="stylesheet" href="../style.css" />
     <link rel="alternate" hreflang="en" href="https://easecube.echin.net/index.html" />
@@ -22,6 +22,7 @@
       <a class="brand" href="index.html"
         ><img src="../icon.png" alt="" />EaseCube</a
       >
+      <a href="updates.html">更新內容</a>
       <a href="support.html">支援</a>
       <a href="privacy.html">隱私權</a>
       <a href="terms.html">條款</a>
@@ -47,7 +48,7 @@
         </div>
       </div>
 
-      <p>從第一次復原到 CFOP：初學者解法與 CFOP 的教程、每個公式都附圖片與播放，還有能為你自己的打亂顯示完整解法的解題器。支援 iPhone、iPad 與 Mac。</p>
+      <p>從第一次復原到 CFOP、Roux 與 ZZ：教程、每個公式都附圖片與播放、能為你自己的魔術方塊顯示完整解法的解題器、公式練習器，以及支援 GAN 與 Giiker 智能魔方的計時器。支援 iPhone、iPad 與 Mac。</p>
       <p><a class="store" href="https://apps.apple.com/app/id6834292597">在 App Store 下載</a></p>
 
       <h2>螢幕截圖</h2>
@@ -61,16 +62,37 @@
         <figure>
           <picture>
             <source srcset="../screenshots/iphone-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/iphone-solve-light.jpg" alt="EaseCube iPhone: 任何打亂的完整 CFOP 解法" loading="lazy" />
+            <img src="../screenshots/iphone-solve-light.jpg" alt="EaseCube iPhone: 任何打亂的完整解法" loading="lazy" />
           </picture>
-          <figcaption>任何打亂的完整 CFOP 解法</figcaption>
+          <figcaption>任何打亂的完整解法</figcaption>
         </figure>
         <figure>
           <picture>
-            <source srcset="../screenshots/iphone-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/iphone-learn-light.jpg" alt="EaseCube iPhone: 從初學者解法到 Roux 與 ZZ 的教程" loading="lazy" />
+            <source srcset="../screenshots/iphone-timer-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-timer-light.jpg" alt="EaseCube iPhone: Session、圖表與比賽用的打亂" loading="lazy" />
           </picture>
-          <figcaption>從初學者解法到 Roux 與 ZZ 的教程</figcaption>
+          <figcaption>Session、圖表與比賽用的打亂</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-practice-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-practice-light.jpg" alt="EaseCube iPhone: 一個情況一個情況練公式" loading="lazy" />
+          </picture>
+          <figcaption>一個情況一個情況練公式</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-smartcube-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-smartcube-light.jpg" alt="EaseCube iPhone: 在智能魔方上跟著打亂轉" loading="lazy" />
+          </picture>
+          <figcaption>在智能魔方上跟著打亂轉</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/iphone-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/iphone-lesson-light.jpg" alt="EaseCube iPhone: 能在魔術方塊上播放的教程" loading="lazy" />
+          </picture>
+          <figcaption>能在魔術方塊上播放的教程</figcaption>
         </figure>
         <figure>
           <picture>
@@ -79,29 +101,43 @@
           </picture>
           <figcaption>每個公式都附圖片與播放</figcaption>
         </figure>
-        <figure>
-          <picture>
-            <source srcset="../screenshots/iphone-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/iphone-lesson-light.jpg" alt="EaseCube iPhone: 課程裡的每個公式都能播放" loading="lazy" />
-          </picture>
-          <figcaption>課程裡的每個公式都能播放</figcaption>
-        </figure>
       </div>
       <h3 class="device-heading" id="ipad-heading">iPad</h3>
       <div class="gallery" data-device="ipad" id="ipad-gallery" role="tabpanel" aria-labelledby="ipad-tab">
         <figure>
           <picture>
             <source srcset="../screenshots/ipad-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/ipad-solve-light.jpg" alt="EaseCube iPad: 任何打亂的完整 CFOP 解法" loading="lazy" />
+            <img src="../screenshots/ipad-solve-light.jpg" alt="EaseCube iPad: 任何打亂的完整解法" loading="lazy" />
           </picture>
-          <figcaption>任何打亂的完整 CFOP 解法</figcaption>
+          <figcaption>任何打亂的完整解法</figcaption>
         </figure>
         <figure>
           <picture>
-            <source srcset="../screenshots/ipad-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/ipad-learn-light.jpg" alt="EaseCube iPad: 從初學者解法到 Roux 與 ZZ 的教程" loading="lazy" />
+            <source srcset="../screenshots/ipad-timer-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-timer-light.jpg" alt="EaseCube iPad: Session、圖表與比賽用的打亂" loading="lazy" />
           </picture>
-          <figcaption>從初學者解法到 Roux 與 ZZ 的教程</figcaption>
+          <figcaption>Session、圖表與比賽用的打亂</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-practice-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-practice-light.jpg" alt="EaseCube iPad: 一個情況一個情況練公式" loading="lazy" />
+          </picture>
+          <figcaption>一個情況一個情況練公式</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-smartcube-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-smartcube-light.jpg" alt="EaseCube iPad: 在智能魔方上跟著打亂轉" loading="lazy" />
+          </picture>
+          <figcaption>在智能魔方上跟著打亂轉</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/ipad-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/ipad-lesson-light.jpg" alt="EaseCube iPad: 能在魔術方塊上播放的教程" loading="lazy" />
+          </picture>
+          <figcaption>能在魔術方塊上播放的教程</figcaption>
         </figure>
         <figure>
           <picture>
@@ -110,29 +146,43 @@
           </picture>
           <figcaption>每個公式都附圖片與播放</figcaption>
         </figure>
-        <figure>
-          <picture>
-            <source srcset="../screenshots/ipad-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/ipad-lesson-light.jpg" alt="EaseCube iPad: 課程裡的每個公式都能播放" loading="lazy" />
-          </picture>
-          <figcaption>課程裡的每個公式都能播放</figcaption>
-        </figure>
       </div>
       <h3 class="device-heading" id="mac-heading">Mac</h3>
       <div class="gallery" data-device="mac" id="mac-gallery" role="tabpanel" aria-labelledby="mac-tab">
         <figure>
           <picture>
             <source srcset="../screenshots/mac-solve-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/mac-solve-light.jpg" alt="EaseCube Mac: 任何打亂的完整 CFOP 解法" loading="lazy" />
+            <img src="../screenshots/mac-solve-light.jpg" alt="EaseCube Mac: 任何打亂的完整解法" loading="lazy" />
           </picture>
-          <figcaption>任何打亂的完整 CFOP 解法</figcaption>
+          <figcaption>任何打亂的完整解法</figcaption>
         </figure>
         <figure>
           <picture>
-            <source srcset="../screenshots/mac-learn-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/mac-learn-light.jpg" alt="EaseCube Mac: 從初學者解法到 Roux 與 ZZ 的教程" loading="lazy" />
+            <source srcset="../screenshots/mac-timer-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-timer-light.jpg" alt="EaseCube Mac: Session、圖表與比賽用的打亂" loading="lazy" />
           </picture>
-          <figcaption>從初學者解法到 Roux 與 ZZ 的教程</figcaption>
+          <figcaption>Session、圖表與比賽用的打亂</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-practice-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-practice-light.jpg" alt="EaseCube Mac: 一個情況一個情況練公式" loading="lazy" />
+          </picture>
+          <figcaption>一個情況一個情況練公式</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-smartcube-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-smartcube-light.jpg" alt="EaseCube Mac: 在智能魔方上跟著打亂轉" loading="lazy" />
+          </picture>
+          <figcaption>在智能魔方上跟著打亂轉</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../screenshots/mac-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="../screenshots/mac-lesson-light.jpg" alt="EaseCube Mac: 能在魔術方塊上播放的教程" loading="lazy" />
+          </picture>
+          <figcaption>能在魔術方塊上播放的教程</figcaption>
         </figure>
         <figure>
           <picture>
@@ -141,45 +191,46 @@
           </picture>
           <figcaption>每個公式都附圖片與播放</figcaption>
         </figure>
-        <figure>
-          <picture>
-            <source srcset="../screenshots/mac-lesson-dark.jpg" media="(prefers-color-scheme: dark)" />
-            <img src="../screenshots/mac-lesson-light.jpg" alt="EaseCube Mac: 課程裡的每個公式都能播放" loading="lazy" />
-          </picture>
-          <figcaption>課程裡的每個公式都能播放</figcaption>
-        </figure>
       </div>
 
       <h2>功能一覽</h2>
       <ul class="features">
         <li>
           <h3>解題器</h3>
-          <p>輸入打亂公式，或手動為魔術方塊上色，就能看到完整的 CFOP 解法：十字、F2L、OLL 與 PLL，一步一步轉動播放。</p>
+          <p>輸入打亂公式、手動上色、用相機掃描，或從智能魔方讀取，就能看到完整解法（CFOP 或新手解法），一步一步轉動播放。</p>
         </li>
         <li>
           <h3>教程</h3>
-          <p>先從初學者的層先法開始，再學 CFOP。教程裡的每個公式都能在魔術方塊上播放。</p>
+          <p>新手的層先法、CFOP、Roux 與 ZZ。教程裡的每個公式都能在魔術方塊上播放，「繼續學習」會接著上次的進度。</p>
         </li>
         <li>
           <h3>公式</h3>
-          <p>F2L、4LLL、OLL 與 PLL，依形狀分組，每個都附情況圖片、步數與播放。</p>
+          <p>F2L、4LLL、OLL、PLL、COLL、ZBLL 與 CMLL，依形狀分組，可以收藏、標記學習進度，也能換成自己的公式。</p>
+        </li>
+        <li>
+          <h3>練習</h3>
+          <p>公式練習器記下每個情況的時間，學習計畫告訴你今天要複習哪些；十字練習會列出六個顏色各自的最短十字。</p>
         </li>
         <li>
           <h3>計時器</h3>
-          <p>按住開始、15 秒觀察、+2 與 DNF、最佳單次、ao5 與 ao12。任何一次成績都能在「解題」頁面開啟。</p>
+          <p>觀察時間、+2 與 DNF、Session、圖表、隨機狀態打亂、每日打亂與主畫面小工具、每日連續與里程碑。</p>
+        </li>
+        <li>
+          <h3>智能魔方</h3>
+          <p>用藍牙連線 GAN i4 或 Giiker i3s，一步一步跟著打亂轉；轉第一步就開始計時，還原時自動停止。</p>
         </li>
         <li>
           <h3>適合所有人</h3>
-          <p>適合色盲的字母標示、可調整的文字大小、VoiceOver 標籤與自訂魔術方塊配色，提供七種語言。</p>
+          <p>適合色盲的字母標示、可調整的文字大小、VoiceOver 標籤、自訂魔術方塊配色、捷徑、Siri 與 Spotlight，提供七種語言。</p>
         </li>
         <li>
           <h3>注重隱私</h3>
-          <p>不需帳號、沒有廣告、不追蹤。所有資料都留在你的裝置上，App 也能離線使用。</p>
+          <p>不需帳號、沒有廣告、不追蹤。所有資料都留在你的裝置上，App 也能離線使用；藍牙只和你的智能魔方連線。</p>
         </li>
       </ul>
 
       <h2>EaseCube Pro</h2>
-      <p>一次性購買，加入相機掃描、Roux 與 ZZ 教程、COLL、ZBLL 與 CMLL 公式，以及計時器的 ao100 與最佳平均。初學者解法、CFOP 與所有設定仍然免費。</p>
+      <p>一次性購買，加入相機掃描、Roux 與 ZZ 教程、COLL、ZBLL 與 CMLL 以及換成自己的公式、解題頁的 COLL 與 ZBLL 選項、所有公式組的練習、X-Cross 練習、解法回顧、更多 Session 與完整的計時統計。新手解法、CFOP、解題器、計時器、智能魔方連線與所有設定仍然免費。</p>
     </main>
     <footer>
       <a href="support.html">支援</a><a href="privacy.html">隱私權政策</a

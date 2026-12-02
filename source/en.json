@@ -3,17 +3,18 @@
  "nav": {
   "support": "Support",
   "privacy": "Privacy",
-  "terms": "Terms"
+  "terms": "Terms",
+  "updates": "What's New"
  },
  "footer": {
   "privacy": "Privacy Policy",
   "terms": "Terms of Use"
  },
  "title": "EaseCube — Learn to solve the Rubik's Cube",
- "description": "Learn the Rubik's Cube from your first solve to CFOP, Roux and ZZ. Type a scramble or colour your cube and see every step of the solution. On iPhone, iPad and Mac, offline and private.",
+ "description": "Learn the Rubik's Cube from your first solve to CFOP, Roux and ZZ. Solve any scramble step by step, practise algorithms, and time solves with a GAN or Giiker smart cube. On iPhone, iPad and Mac, offline and private.",
  "iconAlt": "EaseCube app icon",
  "tagline": "Learn to solve the cube, step by step",
- "intro": "From your first solve to CFOP: lessons for the beginner's method and CFOP, every algorithm with a picture and playback, and a solver that shows the full solution for your own scramble. On iPhone, iPad and Mac.",
+ "intro": "From your first solve to CFOP, Roux and ZZ: lessons, every algorithm with a picture and playback, a solver that shows the full solution for your own cube, an algorithm trainer, and a timer that works with GAN and Giiker smart cubes. On iPhone, iPad and Mac.",
  "store": "Download on the App Store",
  "screenshotsHeading": "Screenshots",
  "device": "Device",
@@ -22,49 +23,65 @@
  "screenshots": [
   [
    "solve",
-   "The full CFOP solution for any scramble"
+   "The full solution for any scramble"
   ],
   [
-   "learn",
-   "Lessons from the beginner's method to Roux and ZZ"
+   "timer",
+   "Sessions, charts and competition-style scrambles"
   ],
   [
-   "algorithms",
-   "Every algorithm with a picture and playback"
+   "practice",
+   "Practise algorithms case by case"
+  ],
+  [
+   "smartcube",
+   "Follow the scramble on a smart cube"
   ],
   [
    "lesson",
    "Lessons you can play on the cube"
+  ],
+  [
+   "algorithms",
+   "Every algorithm with a picture and playback"
   ]
  ],
  "featuresHeading": "What's inside",
  "features": [
   [
    "Solver",
-   "Type a scramble, or colour in your cube by hand, and see the full CFOP solution: cross, F2L, OLL and PLL, played turn by turn."
+   "Type a scramble, colour in your cube, scan it, or read it from a smart cube, and see the full solution, CFOP or the beginner's method, played turn by turn."
   ],
   [
    "Lessons",
-   "Start with the beginner's layer-by-layer method, then CFOP. Every algorithm in the lessons can be played on the cube."
+   "The beginner's layer-by-layer method, CFOP, Roux and ZZ. Every algorithm in the lessons can be played on the cube, and Continue Learning picks up where you left off."
   ],
   [
    "Algorithms",
-   "F2L, 4LLL, OLL and PLL, grouped by shape, each with a picture of the case, the move count and playback."
+   "F2L, 4LLL, OLL, PLL, COLL, ZBLL and CMLL, grouped by shape, with favourites, learning marks and your own algorithms."
+  ],
+  [
+   "Practice",
+   "An algorithm trainer with times for every case, a review plan for what to practise today, and cross practice with the shortest cross for each colour."
   ],
   [
    "Timer",
-   "Hold to start, 15-second inspection, +2 and DNF, best single, ao5 and ao12. Open any solve on the Solve page."
+   "Inspection, +2 and DNF, sessions, charts, random-state scrambles, today's scramble with a Home Screen widget, daily streaks and milestones."
+  ],
+  [
+   "Smart cubes",
+   "Connect a GAN i4 or Giiker i3s over Bluetooth. Follow the scramble turn by turn; the timer starts with your first turn and stops when the cube is solved."
   ],
   [
    "For everyone",
-   "Colour-blind-friendly letters, adjustable text size, VoiceOver labels and custom cube colours, in seven languages."
+   "Colour-blind-friendly letters, adjustable text size, VoiceOver labels, custom cube colours, Shortcuts, Siri and Spotlight, in seven languages."
   ],
   [
    "Private",
-   "No accounts, no ads, no tracking. Everything stays on your device, and the app works offline."
+   "No accounts, no ads, no tracking. Everything stays on your device and the app works offline. Bluetooth only talks to your smart cube."
   ]
  ],
- "pro": "A one-time purchase that adds the camera scan, the Roux and ZZ lessons, COLL, ZBLL and CMLL algorithms, and ao100 and best averages in the timer. The beginner's method, CFOP and all settings stay free.",
+ "pro": "A one-time purchase that adds the camera scan, the Roux and ZZ lessons, COLL, ZBLL and CMLL with your own algorithms, the COLL and ZBLL options on the Solve page, practice for every algorithm set, X-Cross practice, solution review, extra sessions and full timer statistics. The beginner's method, CFOP, the solver, the timer, smart cube connection and all settings stay free.",
  "support": {
   "title": "EaseCube Support",
   "heading": "Support",
@@ -135,6 +152,54 @@
    ],
    [
     "h2",
+    "Smart cubes"
+   ],
+   [
+    "h3",
+    "Which smart cubes work?"
+   ],
+   [
+    "p",
+    "GAN i4 and Giiker i3s. Connect in Settings → <strong>Smart Cube</strong> → <strong>Connect a Smart Cube</strong>. EaseCube asks for Bluetooth permission the first time, and connects only while the app is open."
+   ],
+   [
+    "h3",
+    "The cube in the app doesn't match mine."
+   ],
+   [
+    "p",
+    "For a GAN i4, tap <strong>Realign</strong>. For a Giiker i3s, solve the cube in your hand and tap <strong>My Cube Is Solved</strong>. Hold the cube as <strong>Holding while scrambling</strong> says (white or yellow on top, green in front), and double-tap the 3D cube or tap <strong>Reset View</strong> to match its direction."
+   ],
+   [
+    "h3",
+    "How does smart cube timing work?"
+   ],
+   [
+    "p",
+    "On the <strong>Timer</strong> tab, do the scramble on your cube; each step turns green as you go. When the cube matches, your first turn starts the timer and solving the cube stops it."
+   ],
+   [
+    "h2",
+    "Practice, timer and shortcuts"
+   ],
+   [
+    "h3",
+    "How do I practise algorithms?"
+   ],
+   [
+    "p",
+    "<strong>Algorithms</strong> → <strong>Practice</strong>, choose the sets and cases, then <strong>Start Practice</strong>. <strong>Review Today</strong> shows the cases that are due, and <strong>Cross Practice</strong> is on the same screen."
+   ],
+   [
+    "h3",
+    "How do I add the widget or use Shortcuts?"
+   ],
+   [
+    "p",
+    "Touch and hold the Home Screen, tap Edit → Add Widget and choose EaseCube for today's scramble. In the Shortcuts app or with Siri you can start the timer, open today's scramble or a lesson, or solve a scramble. Lessons and algorithms also appear in Spotlight."
+   ],
+   [
+    "h2",
     "Contact"
    ],
    [
@@ -146,7 +211,7 @@
  "privacy": {
   "title": "EaseCube Privacy Policy",
   "heading": "Privacy Policy",
-  "updated": "Last updated: 13 November 2026",
+  "updated": "Last updated: 3 December 2026",
   "blocks": [
    [
     "p",
@@ -167,7 +232,7 @@
    [
     "ul",
     [
-     "Your settings, lesson progress and solve times are saved on your device only.",
+     "Your settings, lesson progress, solve times, practice records and the smart cube you connected are saved on your device only.",
      "They aren't synced or uploaded anywhere. Deleting the app removes them."
     ]
    ],
@@ -178,6 +243,26 @@
    [
     "p",
     "If you use the camera scan, EaseCube reads the colours of the cube from the camera picture on your device. Pictures are never saved, uploaded or shared. The app asks for camera permission the first time, and you can turn it off at any time in your device's Settings."
+   ],
+   [
+    "h2",
+    "Bluetooth and smart cubes"
+   ],
+   [
+    "p",
+    "If you connect a smart cube, EaseCube uses Bluetooth to receive the cube's turns, direction and battery level. This data stays between the cube and your device and is never uploaded. EaseCube connects only while it's open, and remembers the cube you connected, on your device, so it can reconnect."
+   ],
+   [
+    "h2",
+    "Widget, Shortcuts and Spotlight"
+   ],
+   [
+    "ul",
+    [
+     "The Home Screen widget reads today's scramble and your times from your device.",
+     "Shortcuts and Siri open pages in EaseCube on your device. Siri requests are handled by Apple under Apple's privacy policy.",
+     "Lessons and algorithms are added to Spotlight's index on your device only."
+    ]
    ],
    [
     "h2",
@@ -232,7 +317,7 @@
  "terms": {
   "title": "EaseCube Terms of Use",
   "heading": "Terms of Use",
-  "updated": "Last updated: 13 November 2026",
+  "updated": "Last updated: 3 December 2026",
   "blocks": [
    [
     "p",
@@ -249,8 +334,9 @@
    [
     "ul",
     [
-     "EaseCube is for learning and practising the Rubik's Cube: lessons, algorithms, a solver and a timer.",
-     "Solutions and algorithms are generated and checked by the app, but always confirm on your own cube; we can't guarantee every solution suits every cube or competition rule."
+     "EaseCube is for learning and practising the Rubik's Cube: lessons, algorithms, practice, a solver and a timer, with optional smart cube support.",
+     "Solutions and algorithms are generated and checked by the app, but always confirm on your own cube; we can't guarantee every solution suits every cube or competition rule.",
+     "Smart cube support depends on the cube and its firmware; we can't guarantee that every cube or firmware version works."
     ]
    ],
    [
@@ -264,7 +350,7 @@
      "Payment is charged to your Apple Account when you confirm the purchase. The price is shown in the app before you buy.",
      "Restore Purchases makes Pro available on your other devices signed in with the same Apple Account.",
      "Refunds are handled by Apple. Request one at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.",
-     "The beginner's method, CFOP, the solver, the timer's basic statistics and all settings stay free."
+     "The beginner's method, CFOP, the solver, the timer's basic statistics, smart cube connection and timing, and all settings stay free."
     ]
    ],
    [
@@ -290,6 +376,94 @@
    [
     "p",
     "We'll update this page if these terms change, with a new date at the top. Questions are welcome through the <a href=\"support.html\">support page</a>."
+   ]
+  ]
+ },
+ "updates": {
+  "title": "What's New in EaseCube",
+  "heading": "What's New",
+  "blocks": [
+   [
+    "h2",
+    "Version 1.1 · December 2026"
+   ],
+   [
+    "p",
+    "EaseCube 1.1 is our biggest update yet."
+   ],
+   [
+    "h3",
+    "Smart cubes"
+   ],
+   [
+    "ul",
+    [
+     "Connect a GAN i4 or Giiker i3s over Bluetooth. Follow the scramble turn by turn, and the timer starts with your first turn and stops when the cube is solved.",
+     "Solve the cube in your hand on the Solve page."
+    ]
+   ],
+   [
+    "h3",
+    "Practice"
+   ],
+   [
+    "ul",
+    [
+     "Algorithm trainer with times for every case, favourites and learning marks.",
+     "A review plan that tells you which algorithms to practise today.",
+     "Cross practice with the shortest cross for each colour, and X-Cross practice (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "Timer"
+   ],
+   [
+    "ul",
+    [
+     "Sessions, a chart of your times, random-state scrambles like in competition, and +2 / DNF right after a solve.",
+     "Today's scramble, a Home Screen widget, daily streaks and milestones.",
+     "Distribution, daily averages and session comparison (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "Solve"
+   ],
+   [
+    "ul",
+    [
+     "Beginner's method solutions, and COLL / ZBLL last-layer options (Pro).",
+     "Solution review: see where your own solution took the most moves (Pro).",
+     "Your own algorithms in place of the defaults (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "Also new"
+   ],
+   [
+    "ul",
+    [
+     "Shortcuts and Siri: start the timer, open today's scramble, a lesson, or solve a scramble.",
+     "Find lessons and algorithms in Spotlight.",
+     "A short welcome that points you to the right lessons, and Continue Learning."
+    ]
+   ],
+   [
+    "h2",
+    "Version 1.0 · November 2026"
+   ],
+   [
+    "ul",
+    [
+     "A solver that shows the full CFOP solution for any scramble, played turn by turn on a 3D cube or a net.",
+     "Lessons for the beginner's method and CFOP, plus Roux and ZZ (Pro).",
+     "F2L, 4LLL, OLL and PLL, plus COLL, ZBLL and CMLL (Pro).",
+     "Colour by hand, and camera scan (Pro).",
+     "A timer with inspection, +2 and DNF, ao5 and ao12.",
+     "Seven languages, colour-blind-friendly letters, text size and VoiceOver."
+    ]
    ]
   ]
  }

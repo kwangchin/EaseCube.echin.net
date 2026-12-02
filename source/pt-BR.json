@@ -3,17 +3,18 @@
  "nav": {
   "support": "Suporte",
   "privacy": "Privacidade",
-  "terms": "Termos"
+  "terms": "Termos",
+  "updates": "Novidades"
  },
  "footer": {
   "privacy": "Política de Privacidade",
   "terms": "Termos de Uso"
  },
  "title": "EaseCube — Aprenda a resolver o cubo mágico",
- "description": "Aprenda o cubo mágico da sua primeira resolução até CFOP, Roux e ZZ. Digite um embaralhamento ou pinte o seu cubo e veja cada passo da solução. No iPhone, iPad e Mac, offline e com privacidade.",
+ "description": "Aprenda o cubo mágico da sua primeira resolução até CFOP, Roux e ZZ. Resolva qualquer embaralhamento passo a passo, pratique algoritmos e cronometre com um cubo inteligente GAN ou Giiker. No iPhone, iPad e Mac, offline e com privacidade.",
  "iconAlt": "Ícone do app EaseCube",
  "tagline": "Aprenda a resolver o cubo, passo a passo",
- "intro": "Da sua primeira resolução até CFOP: aulas do método para iniciantes e de CFOP, todos os algoritmos com imagem e reprodução, e um solucionador que mostra a solução completa do seu próprio embaralhamento. No iPhone, iPad e Mac.",
+ "intro": "Da sua primeira resolução até CFOP, Roux e ZZ: aulas, todos os algoritmos com imagem e reprodução, um solucionador que mostra a solução completa do seu próprio cubo, prática de algoritmos e um cronômetro compatível com cubos inteligentes GAN e Giiker. No iPhone, iPad e Mac.",
  "store": "Baixar na App Store",
  "screenshotsHeading": "Capturas de tela",
  "device": "Dispositivo",
@@ -22,49 +23,65 @@
  "screenshots": [
   [
    "solve",
-   "A solução CFOP completa para qualquer embaralhamento"
+   "A solução completa de qualquer embaralhamento"
   ],
   [
-   "learn",
-   "Aulas do método para iniciantes até Roux e ZZ"
+   "timer",
+   "Sessões, gráficos e embaralhamentos de competição"
+  ],
+  [
+   "practice",
+   "Pratique algoritmos caso a caso"
+  ],
+  [
+   "smartcube",
+   "Siga o embaralhamento com um cubo inteligente"
+  ],
+  [
+   "lesson",
+   "Aulas que você pode reproduzir no cubo"
   ],
   [
    "algorithms",
    "Todos os algoritmos com imagem e reprodução"
-  ],
-  [
-   "lesson",
-   "Aulas com cada algoritmo reproduzível"
   ]
  ],
  "featuresHeading": "O que tem dentro",
  "features": [
   [
    "Solucionador",
-   "Digite um embaralhamento ou pinte o seu cubo à mão e veja a solução CFOP completa: cruz, F2L, OLL e PLL, reproduzida giro a giro."
+   "Digite um embaralhamento, pinte seu cubo, escaneie ou leia de um cubo inteligente e veja a solução completa, CFOP ou o método para iniciantes, giro a giro."
   ],
   [
    "Aulas",
-   "Comece com o método de camadas para iniciantes e depois passe para o CFOP. Todos os algoritmos das aulas podem ser reproduzidos no cubo."
+   "O método camada por camada para iniciantes, CFOP, Roux e ZZ. Todos os algoritmos das aulas podem ser reproduzidos no cubo, e Continuar aprendendo retoma de onde você parou."
   ],
   [
    "Algoritmos",
-   "F2L, 4LLL, OLL e PLL, agrupados por formato, cada um com uma imagem do caso, o número de movimentos e a reprodução."
+   "F2L, 4LLL, OLL, PLL, COLL, ZBLL e CMLL, agrupados por formato, com favoritos, marcas de aprendizado e seus próprios algoritmos."
+  ],
+  [
+   "Prática",
+   "Prática de algoritmos com tempos por caso, um plano de revisão com o que praticar hoje e prática de cruz com a cruz mais curta de cada cor."
   ],
   [
    "Cronômetro",
-   "Segure para começar, inspeção de 15 segundos, +2 e DNF, melhor tempo único, ao5 e ao12. Abra qualquer resolução na aba Resolver."
+   "Inspeção, +2 e DNF, sessões, gráficos, embaralhamentos de estado aleatório, o embaralhamento de hoje com um widget na tela de início, sequências diárias e marcos."
+  ],
+  [
+   "Cubos inteligentes",
+   "Conecte um GAN i4 ou Giiker i3s por Bluetooth. Siga o embaralhamento giro a giro; o cronômetro começa no primeiro giro e para quando o cubo é resolvido."
   ],
   [
    "Para todos",
-   "Letras acessíveis para daltônicos, tamanho de texto ajustável, rótulos do VoiceOver e cores de cubo personalizadas, em sete idiomas."
+   "Letras para daltônicos, tamanho de texto ajustável, rótulos do VoiceOver, cores de cubo personalizadas, Atalhos, Siri e Spotlight, em sete idiomas."
   ],
   [
    "Privado",
-   "Sem contas, sem anúncios, sem rastreamento. Tudo fica no seu dispositivo, e o app funciona offline."
+   "Sem contas, sem anúncios, sem rastreamento. Tudo fica no seu dispositivo e o app funciona offline. O Bluetooth só se comunica com o seu cubo inteligente."
   ]
  ],
- "pro": "Uma compra única que adiciona o escaneamento com a câmera, as aulas de Roux e ZZ, os algoritmos COLL, ZBLL e CMLL, e o ao100 e as melhores médias no cronômetro. O método para iniciantes, o CFOP e todos os ajustes continuam gratuitos.",
+ "pro": "Uma compra única que adiciona o escaneamento com a câmera, as aulas de Roux e ZZ, COLL, ZBLL e CMLL com seus próprios algoritmos, as opções COLL e ZBLL em Resolver, a prática de todos os conjuntos de algoritmos, a prática de X-Cross, a revisão de soluções, mais sessões e todas as estatísticas do cronômetro. O método para iniciantes, CFOP, o solucionador, o cronômetro, a conexão de cubos inteligentes e todos os ajustes continuam grátis.",
  "support": {
   "title": "Suporte do EaseCube",
   "heading": "Suporte",
@@ -135,6 +152,54 @@
    ],
    [
     "h2",
+    "Cubos inteligentes"
+   ],
+   [
+    "h3",
+    "Quais cubos inteligentes funcionam?"
+   ],
+   [
+    "p",
+    "GAN i4 e Giiker i3s. Conecte em Ajustes → <strong>Cubo inteligente</strong> → <strong>Conectar um cubo inteligente</strong>. Na primeira vez o EaseCube pede permissão para usar o Bluetooth, e só se conecta enquanto o app está aberto."
+   ],
+   [
+    "h3",
+    "O cubo do app não corresponde ao meu."
+   ],
+   [
+    "p",
+    "Com um GAN i4, toque em <strong>Realinhar</strong>. Com um Giiker i3s, resolva o cubo na sua mão e toque em <strong>Meu cubo está resolvido</strong>. Segure o cubo como diz <strong>Orientação ao embaralhar</strong> (branco ou amarelo em cima, verde na frente) e toque duas vezes no cubo 3D ou em <strong>Redefinir visualização</strong> para alinhar a direção."
+   ],
+   [
+    "h3",
+    "Como funciona o cronômetro com um cubo inteligente?"
+   ],
+   [
+    "p",
+    "Na aba <strong>Cronômetro</strong>, faça o embaralhamento no seu cubo; cada passo fica verde quando você acerta. Quando o cubo corresponde, o primeiro giro inicia o cronômetro e resolver o cubo o para."
+   ],
+   [
+    "h2",
+    "Prática, cronômetro e atalhos"
+   ],
+   [
+    "h3",
+    "Como pratico algoritmos?"
+   ],
+   [
+    "p",
+    "<strong>Algoritmos</strong> → <strong>Prática</strong>, escolha os conjuntos e os casos e toque em <strong>Começar a praticar</strong>. <strong>Revisar hoje</strong> mostra os casos pendentes, e <strong>Prática de cruz</strong> fica na mesma tela."
+   ],
+   [
+    "h3",
+    "Como adiciono o widget ou uso Atalhos?"
+   ],
+   [
+    "p",
+    "Toque e segure a tela de início, toque em Editar → Adicionar Widget e escolha o EaseCube para ver o embaralhamento de hoje. No app Atalhos ou com a Siri você pode iniciar o cronômetro, abrir o embaralhamento de hoje ou uma aula, ou resolver um embaralhamento. As aulas e os algoritmos também aparecem no Spotlight."
+   ],
+   [
+    "h2",
     "Contato"
    ],
    [
@@ -146,7 +211,7 @@
  "privacy": {
   "title": "Política de Privacidade do EaseCube",
   "heading": "Política de Privacidade",
-  "updated": "Última atualização: 13 de novembro de 2026",
+  "updated": "Última atualização: 3 de dezembro de 2026",
   "blocks": [
    [
     "p",
@@ -167,7 +232,7 @@
    [
     "ul",
     [
-     "Seus ajustes, seu progresso nas aulas e seus tempos de resolução são salvos somente no seu dispositivo.",
+     "Seus ajustes, o progresso das aulas, seus tempos, os registros de prática e o cubo inteligente que você conectou ficam salvos apenas no seu dispositivo.",
      "Eles não são sincronizados nem enviados para lugar nenhum. Apagar o app os remove."
     ]
    ],
@@ -178,6 +243,26 @@
    [
     "p",
     "Se você usar o escaneamento com a câmera, o EaseCube lê as cores do cubo a partir da imagem da câmera no seu dispositivo. As imagens nunca são salvas, enviadas ou compartilhadas. O app pede permissão para usar a câmera na primeira vez, e você pode desativá-la a qualquer momento nos Ajustes do seu dispositivo."
+   ],
+   [
+    "h2",
+    "Bluetooth e cubos inteligentes"
+   ],
+   [
+    "p",
+    "Se você conectar um cubo inteligente, o EaseCube usa o Bluetooth para receber os giros, a direção e o nível de bateria do cubo. Esses dados só trafegam entre o cubo e o seu dispositivo e nunca são enviados para outro lugar. O EaseCube só se conecta enquanto está aberto e lembra, no seu dispositivo, o cubo que você conectou para poder se reconectar."
+   ],
+   [
+    "h2",
+    "Widget, Atalhos e Spotlight"
+   ],
+   [
+    "ul",
+    [
+     "O widget da tela de início lê o embaralhamento de hoje e seus tempos a partir do seu dispositivo.",
+     "Atalhos e a Siri abrem páginas do EaseCube no seu dispositivo. As solicitações à Siri são tratadas pela Apple de acordo com a política de privacidade da Apple.",
+     "As aulas e os algoritmos são adicionados apenas ao índice do Spotlight no seu dispositivo."
+    ]
    ],
    [
     "h2",
@@ -232,7 +317,7 @@
  "terms": {
   "title": "Termos de Uso do EaseCube",
   "heading": "Termos de Uso",
-  "updated": "Última atualização: 13 de novembro de 2026",
+  "updated": "Última atualização: 3 de dezembro de 2026",
   "blocks": [
    [
     "p",
@@ -249,8 +334,9 @@
    [
     "ul",
     [
-     "O EaseCube serve para aprender e praticar o cubo mágico: aulas, algoritmos, um solucionador e um cronômetro.",
-     "As soluções e os algoritmos são gerados e verificados pelo app, mas sempre confirme no seu próprio cubo; não podemos garantir que todas as soluções sirvam para todos os cubos ou regras de competição."
+     "O EaseCube serve para aprender e praticar o cubo mágico: aulas, algoritmos, prática, um solucionador e um cronômetro, com suporte opcional a cubos inteligentes.",
+     "As soluções e os algoritmos são gerados e verificados pelo app, mas sempre confirme no seu próprio cubo; não podemos garantir que todas as soluções sirvam para todos os cubos ou regras de competição.",
+     "O suporte a cubos inteligentes depende do cubo e do seu firmware; não podemos garantir que todos os cubos ou versões de firmware funcionem."
     ]
    ],
    [
@@ -264,7 +350,7 @@
      "O pagamento é cobrado na sua Apple Account quando você confirma a compra. O preço é exibido no app antes da compra.",
      "Restaurar compras disponibiliza o Pro nos seus outros dispositivos com a sessão iniciada na mesma Apple Account.",
      "Os reembolsos são processados pela Apple. Solicite um em <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.",
-     "O método para iniciantes, o CFOP, o solucionador, as estatísticas básicas do cronômetro e todos os ajustes continuam gratuitos."
+     "O método para iniciantes, CFOP, o solucionador, as estatísticas básicas do cronômetro, a conexão e o cronômetro com cubos inteligentes e todos os ajustes continuam grátis."
     ]
    ],
    [
@@ -290,6 +376,94 @@
    [
     "p",
     "Atualizaremos esta página se estes termos mudarem, com uma nova data no topo. Envie suas dúvidas pela <a href=\"support.html\">página de suporte</a>."
+   ]
+  ]
+ },
+ "updates": {
+  "title": "Novidades do EaseCube",
+  "heading": "Novidades",
+  "blocks": [
+   [
+    "h2",
+    "Versão 1.1 · dezembro de 2026"
+   ],
+   [
+    "p",
+    "O EaseCube 1.1 é a nossa maior atualização até agora."
+   ],
+   [
+    "h3",
+    "Cubos inteligentes"
+   ],
+   [
+    "ul",
+    [
+     "Conecte um GAN i4 ou Giiker i3s por Bluetooth. Siga o embaralhamento giro a giro; o cronômetro começa no primeiro giro e para quando o cubo é resolvido.",
+     "Resolva na aba Resolver o cubo que está na sua mão."
+    ]
+   ],
+   [
+    "h3",
+    "Prática"
+   ],
+   [
+    "ul",
+    [
+     "Prática de algoritmos com tempos por caso, favoritos e marcas de aprendizado.",
+     "Um plano de revisão que mostra quais algoritmos praticar hoje.",
+     "Prática de cruz com a cruz mais curta de cada cor, e prática de X-Cross (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "Cronômetro"
+   ],
+   [
+    "ul",
+    [
+     "Sessões, gráfico de tempos, embaralhamentos de estado aleatório como em competições e +2 / DNF logo depois de cada resolução.",
+     "Embaralhamento diário, widget na tela de início, sequências diárias e marcos.",
+     "Distribuição, médias diárias e comparação de sessões (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "Resolver"
+   ],
+   [
+    "ul",
+    [
+     "Soluções pelo método para iniciantes e opções COLL / ZBLL para a última camada (Pro).",
+     "Revisão da solução: veja em que etapa a sua solução usou mais movimentos (Pro).",
+     "Seus próprios algoritmos no lugar dos padrão (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "E mais"
+   ],
+   [
+    "ul",
+    [
+     "Atalhos e Siri: inicie o cronômetro, abra o embaralhamento de hoje ou uma aula, ou resolva um embaralhamento.",
+     "Encontre aulas e algoritmos no Spotlight.",
+     "Uma breve boas-vindas que leva às aulas certas, e Continuar aprendendo."
+    ]
+   ],
+   [
+    "h2",
+    "Versão 1.0 · novembro de 2026"
+   ],
+   [
+    "ul",
+    [
+     "Um solucionador que mostra a solução CFOP completa de qualquer embaralhamento, giro a giro em um cubo 3D ou em uma planificação.",
+     "Aulas do método para iniciantes e de CFOP, além de Roux e ZZ (Pro).",
+     "F2L, 4LLL, OLL e PLL, além de COLL, ZBLL e CMLL (Pro).",
+     "Pintar à mão e escaneamento com a câmera (Pro).",
+     "Um cronômetro com inspeção, +2 e DNF, ao5 e ao12.",
+     "Sete idiomas, letras para daltônicos, tamanho de texto e VoiceOver."
+    ]
    ]
   ]
  }

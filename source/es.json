@@ -3,17 +3,18 @@
  "nav": {
   "support": "Soporte",
   "privacy": "Privacidad",
-  "terms": "Términos"
+  "terms": "Términos",
+  "updates": "Novedades"
  },
  "footer": {
   "privacy": "Política de privacidad",
   "terms": "Términos de uso"
  },
  "title": "EaseCube — Aprende a resolver el cubo de Rubik",
- "description": "Aprende el cubo de Rubik desde tu primera resolución hasta CFOP, Roux y ZZ. Escribe una mezcla o colorea tu cubo y ve cada paso de la solución. En iPhone, iPad y Mac, sin conexión y con total privacidad.",
+ "description": "Aprende el cubo de Rubik desde tu primera resolución hasta CFOP, Roux y ZZ. Resuelve cualquier mezcla paso a paso, practica algoritmos y cronometra con un cubo inteligente GAN o Giiker. En iPhone, iPad y Mac, sin conexión y con privacidad.",
  "iconAlt": "Icono de la app EaseCube",
  "tagline": "Aprende a resolver el cubo, paso a paso",
- "intro": "Desde tu primera resolución hasta CFOP: lecciones del método para principiantes y de CFOP, cada algoritmo con imagen y reproducción, y un solucionador que muestra la solución completa de tu propia mezcla. En iPhone, iPad y Mac.",
+ "intro": "Desde tu primera resolución hasta CFOP, Roux y ZZ: lecciones, todos los algoritmos con imagen y reproducción, un solucionador que muestra la solución completa de tu propio cubo, práctica de algoritmos y un cronómetro compatible con cubos inteligentes GAN y Giiker. En iPhone, iPad y Mac.",
  "store": "Descargar en el App Store",
  "screenshotsHeading": "Capturas de pantalla",
  "device": "Dispositivo",
@@ -22,49 +23,65 @@
  "screenshots": [
   [
    "solve",
-   "La solución CFOP completa para cualquier mezcla"
+   "La solución completa de cualquier mezcla"
   ],
   [
-   "learn",
-   "Lecciones desde el método para principiantes hasta Roux y ZZ"
+   "timer",
+   "Sesiones, gráficos y mezclas como en competición"
   ],
   [
-   "algorithms",
-   "Cada algoritmo con imagen y reproducción"
+   "practice",
+   "Practica algoritmos caso por caso"
+  ],
+  [
+   "smartcube",
+   "Sigue la mezcla con un cubo inteligente"
   ],
   [
    "lesson",
-   "Lecciones con cada algoritmo reproducible"
+   "Lecciones que puedes reproducir en el cubo"
+  ],
+  [
+   "algorithms",
+   "Todos los algoritmos con imagen y reproducción"
   ]
  ],
  "featuresHeading": "Qué incluye",
  "features": [
   [
    "Solucionador",
-   "Escribe una mezcla o colorea tu cubo a mano y ve la solución CFOP completa: cruz, F2L, OLL y PLL, reproducida giro a giro."
+   "Escribe una mezcla, colorea tu cubo, escanéalo o léelo de un cubo inteligente y verás la solución completa, CFOP o el método para principiantes, giro a giro."
   ],
   [
    "Lecciones",
-   "Empieza con el método por capas para principiantes y luego pasa a CFOP. Cada algoritmo de las lecciones se puede reproducir en el cubo."
+   "El método por capas para principiantes, CFOP, Roux y ZZ. Todos los algoritmos de las lecciones se pueden reproducir en el cubo, y Seguir aprendiendo continúa donde lo dejaste."
   ],
   [
    "Algoritmos",
-   "F2L, 4LLL, OLL y PLL, agrupados por forma, cada uno con una imagen del caso, el número de movimientos y la reproducción."
+   "F2L, 4LLL, OLL, PLL, COLL, ZBLL y CMLL, agrupados por forma, con favoritos, marcas de aprendizaje y tus propios algoritmos."
+  ],
+  [
+   "Práctica",
+   "Práctica de algoritmos con tiempos por caso, un plan de repaso con lo que toca practicar hoy y práctica de cruz con la cruz más corta de cada color."
   ],
   [
    "Cronómetro",
-   "Mantén pulsado para empezar, inspección de 15 segundos, +2 y DNF, mejor tiempo individual, ao5 y ao12. Abre cualquier resolución en la pestaña Resolver."
+   "Inspección, +2 y DNF, sesiones, gráficos, mezclas de estado aleatorio, la mezcla de hoy con un widget en la pantalla de inicio, rachas diarias e hitos."
+  ],
+  [
+   "Cubos inteligentes",
+   "Conecta un GAN i4 o un Giiker i3s por Bluetooth. Sigue la mezcla giro a giro; el cronómetro empieza con tu primer giro y se detiene al resolver el cubo."
   ],
   [
    "Para todos",
-   "Letras aptas para personas con daltonismo, tamaño de texto ajustable, etiquetas de VoiceOver y colores de cubo personalizados, en siete idiomas."
+   "Letras aptas para daltonismo, tamaño de texto ajustable, etiquetas de VoiceOver, colores de cubo personalizados, Atajos, Siri y Spotlight, en siete idiomas."
   ],
   [
-   "Privada",
-   "Sin cuentas, sin anuncios, sin rastreo. Todo se queda en tu dispositivo y la app funciona sin conexión."
+   "Privado",
+   "Sin cuentas, sin anuncios, sin rastreo. Todo se queda en tu dispositivo y la app funciona sin conexión. El Bluetooth solo se comunica con tu cubo inteligente."
   ]
  ],
- "pro": "Una compra única que añade el escaneo con la cámara, las lecciones de Roux y ZZ, los algoritmos COLL, ZBLL y CMLL, y el ao100 y los mejores promedios en el cronómetro. El método para principiantes, CFOP y todos los ajustes siguen siendo gratis.",
+ "pro": "Una compra única que añade el escaneo con la cámara, las lecciones de Roux y ZZ, COLL, ZBLL y CMLL con tus propios algoritmos, las opciones COLL y ZBLL en Resolver, la práctica de todos los conjuntos de algoritmos, la práctica de X-Cross, la revisión de soluciones, más sesiones y todas las estadísticas del cronómetro. El método para principiantes, CFOP, el solucionador, el cronómetro, la conexión de cubos inteligentes y todos los ajustes siguen siendo gratis.",
  "support": {
   "title": "Soporte de EaseCube",
   "heading": "Soporte",
@@ -135,6 +152,54 @@
    ],
    [
     "h2",
+    "Cubos inteligentes"
+   ],
+   [
+    "h3",
+    "¿Qué cubos inteligentes funcionan?"
+   ],
+   [
+    "p",
+    "GAN i4 y Giiker i3s. Conéctalo en Ajustes → <strong>Cubo inteligente</strong> → <strong>Conectar un cubo inteligente</strong>. La primera vez EaseCube pide permiso para usar el Bluetooth, y solo se conecta mientras la app está abierta."
+   ],
+   [
+    "h3",
+    "El cubo de la app no coincide con el mío."
+   ],
+   [
+    "p",
+    "Con un GAN i4, toca <strong>Volver a alinear</strong>. Con un Giiker i3s, resuelve el cubo que tienes en la mano y toca <strong>Mi cubo está resuelto</strong>. Sujeta el cubo como indica <strong>Orientación al mezclar</strong> (blanco o amarillo arriba, verde al frente) y toca dos veces el cubo 3D o <strong>Restablecer vista</strong> para alinear su dirección."
+   ],
+   [
+    "h3",
+    "¿Cómo se cronometra con un cubo inteligente?"
+   ],
+   [
+    "p",
+    "En la pestaña <strong>Cronómetro</strong>, haz la mezcla en tu cubo; cada paso se pone verde cuando lo haces bien. Cuando el cubo coincide, tu primer giro inicia el cronómetro y resolver el cubo lo detiene."
+   ],
+   [
+    "h2",
+    "Práctica, cronómetro y atajos"
+   ],
+   [
+    "h3",
+    "¿Cómo practico algoritmos?"
+   ],
+   [
+    "p",
+    "<strong>Algoritmos</strong> → <strong>Práctica</strong>, elige los conjuntos y los casos y toca <strong>Empezar a practicar</strong>. <strong>Repasar hoy</strong> muestra los casos pendientes, y <strong>Práctica de cruz</strong> está en la misma pantalla."
+   ],
+   [
+    "h3",
+    "¿Cómo añado el widget o uso Atajos?"
+   ],
+   [
+    "p",
+    "Mantén pulsada la pantalla de inicio, toca Editar → Añadir widget y elige EaseCube para ver la mezcla de hoy. En la app Atajos o con Siri puedes iniciar el cronómetro, abrir la mezcla de hoy o una lección, o resolver una mezcla. Las lecciones y los algoritmos también aparecen en Spotlight."
+   ],
+   [
+    "h2",
     "Contacto"
    ],
    [
@@ -146,7 +211,7 @@
  "privacy": {
   "title": "Política de privacidad de EaseCube",
   "heading": "Política de privacidad",
-  "updated": "Última actualización: 13 de noviembre de 2026",
+  "updated": "Última actualización: 3 de diciembre de 2026",
   "blocks": [
    [
     "p",
@@ -167,7 +232,7 @@
    [
     "ul",
     [
-     "Tus ajustes, tu progreso en las lecciones y tus tiempos de resolución se guardan solo en tu dispositivo.",
+     "Tus ajustes, el progreso de las lecciones, tus tiempos, los registros de práctica y el cubo inteligente que conectaste se guardan solo en tu dispositivo.",
      "No se sincronizan ni se suben a ningún lugar. Si eliminas la app, se eliminan con ella."
     ]
    ],
@@ -178,6 +243,26 @@
    [
     "p",
     "Si usas el escaneo con la cámara, EaseCube lee los colores del cubo a partir de la imagen de la cámara en tu dispositivo. Las imágenes nunca se guardan, se suben ni se comparten. La app pide permiso para usar la cámara la primera vez, y puedes desactivarlo en cualquier momento en los Ajustes de tu dispositivo."
+   ],
+   [
+    "h2",
+    "Bluetooth y cubos inteligentes"
+   ],
+   [
+    "p",
+    "Si conectas un cubo inteligente, EaseCube usa el Bluetooth para recibir los giros, la orientación y el nivel de batería del cubo. Estos datos solo viajan entre el cubo y tu dispositivo y nunca se suben a ningún sitio. EaseCube solo se conecta mientras está abierta y recuerda en tu dispositivo el cubo que conectaste para volver a conectarlo."
+   ],
+   [
+    "h2",
+    "Widget, Atajos y Spotlight"
+   ],
+   [
+    "ul",
+    [
+     "El widget de la pantalla de inicio lee la mezcla de hoy y tus tiempos desde tu dispositivo.",
+     "Atajos y Siri abren páginas de EaseCube en tu dispositivo. Apple gestiona las solicitudes a Siri según su política de privacidad.",
+     "Las lecciones y los algoritmos se añaden solo al índice de Spotlight de tu dispositivo."
+    ]
    ],
    [
     "h2",
@@ -232,7 +317,7 @@
  "terms": {
   "title": "Términos de uso de EaseCube",
   "heading": "Términos de uso",
-  "updated": "Última actualización: 13 de noviembre de 2026",
+  "updated": "Última actualización: 3 de diciembre de 2026",
   "blocks": [
    [
     "p",
@@ -249,8 +334,9 @@
    [
     "ul",
     [
-     "EaseCube sirve para aprender y practicar el cubo de Rubik: lecciones, algoritmos, un solucionador y un cronómetro.",
-     "La app genera y comprueba las soluciones y los algoritmos, pero confírmalos siempre en tu propio cubo; no podemos garantizar que todas las soluciones sirvan para todos los cubos o reglas de competición."
+     "EaseCube sirve para aprender y practicar el cubo de Rubik: lecciones, algoritmos, práctica, un solucionador y un cronómetro, con compatibilidad opcional con cubos inteligentes.",
+     "La app genera y comprueba las soluciones y los algoritmos, pero confírmalos siempre en tu propio cubo; no podemos garantizar que todas las soluciones sirvan para todos los cubos o reglas de competición.",
+     "La compatibilidad con cubos inteligentes depende del cubo y de su firmware; no podemos garantizar que funcionen todos los cubos ni todas las versiones de firmware."
     ]
    ],
    [
@@ -264,7 +350,7 @@
      "El pago se carga a tu Apple Account cuando confirmas la compra. El precio se muestra en la app antes de comprar.",
      "Restaurar compras hace que Pro esté disponible en tus otros dispositivos con la sesión iniciada en la misma Apple Account.",
      "Los reembolsos los gestiona Apple. Solicita uno en <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.",
-     "El método para principiantes, CFOP, el solucionador, las estadísticas básicas del cronómetro y todos los ajustes siguen siendo gratis."
+     "El método para principiantes, CFOP, el solucionador, las estadísticas básicas del cronómetro, la conexión y el cronometraje con cubos inteligentes y todos los ajustes siguen siendo gratis."
     ]
    ],
    [
@@ -290,6 +376,94 @@
    [
     "p",
     "Actualizaremos esta página si estos términos cambian, con una nueva fecha en la parte superior. Puedes enviarnos tus preguntas a través de la <a href=\"support.html\">página de soporte</a>."
+   ]
+  ]
+ },
+ "updates": {
+  "title": "Novedades de EaseCube",
+  "heading": "Novedades",
+  "blocks": [
+   [
+    "h2",
+    "Versión 1.1 · diciembre de 2026"
+   ],
+   [
+    "p",
+    "EaseCube 1.1 es nuestra mayor actualización hasta ahora."
+   ],
+   [
+    "h3",
+    "Cubos inteligentes"
+   ],
+   [
+    "ul",
+    [
+     "Conecta un GAN i4 o un Giiker i3s por Bluetooth. Sigue la mezcla giro a giro; el cronómetro empieza con tu primer giro y se detiene al resolver el cubo.",
+     "Resuelve en la pestaña Resolver el cubo que tienes en la mano."
+    ]
+   ],
+   [
+    "h3",
+    "Práctica"
+   ],
+   [
+    "ul",
+    [
+     "Práctica de algoritmos con tiempos por caso, favoritos y marcas de aprendizaje.",
+     "Un plan de repaso que te dice qué algoritmos practicar hoy.",
+     "Práctica de cruz con la cruz más corta de cada color, y práctica de X-Cross (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "Cronómetro"
+   ],
+   [
+    "ul",
+    [
+     "Sesiones, gráfico de tiempos, mezclas de estado aleatorio como en competición y +2 / DNF justo después de cada resolución.",
+     "Mezcla diaria, widget para la pantalla de inicio, rachas diarias e hitos.",
+     "Distribución, medias diarias y comparación de sesiones (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "Resolver"
+   ],
+   [
+    "ul",
+    [
+     "Soluciones con el método para principiantes y opciones COLL / ZBLL para la última capa (Pro).",
+     "Revisión de soluciones: mira en qué paso tu solución usó más movimientos (Pro).",
+     "Tus propios algoritmos en lugar de los predeterminados (Pro)."
+    ]
+   ],
+   [
+    "h3",
+    "Además"
+   ],
+   [
+    "ul",
+    [
+     "Atajos y Siri: inicia el cronómetro, abre la mezcla de hoy o una lección, o resuelve una mezcla.",
+     "Encuentra lecciones y algoritmos en Spotlight.",
+     "Una bienvenida breve que te lleva a las lecciones adecuadas, y Seguir aprendiendo."
+    ]
+   ],
+   [
+    "h2",
+    "Versión 1.0 · noviembre de 2026"
+   ],
+   [
+    "ul",
+    [
+     "Un solucionador que muestra la solución CFOP completa de cualquier mezcla, giro a giro en un cubo 3D o en un desarrollo plano.",
+     "Lecciones del método para principiantes y de CFOP, además de Roux y ZZ (Pro).",
+     "F2L, 4LLL, OLL y PLL, además de COLL, ZBLL y CMLL (Pro).",
+     "Colorear a mano y escaneo con la cámara (Pro).",
+     "Un cronómetro con inspección, +2 y DNF, ao5 y ao12.",
+     "Siete idiomas, letras aptas para daltonismo, tamaño de texto y VoiceOver."
+    ]
    ]
   ]
  }

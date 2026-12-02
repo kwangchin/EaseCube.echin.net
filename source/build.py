@@ -1,9 +1,9 @@
-"""Builds EaseCube.echin.net: one folder per language (en at the root), four pages each, from <lang>.json."""
+"""Builds EaseCube.echin.net: one folder per language (en at the root), five pages each, from <lang>.json."""
 import html, json, os, sys
 
 SITE = sys.argv[1]
 LANGS = [("en", "English"), ("zh-Hant", "繁體中文"), ("zh-Hans", "简体中文"), ("ja", "日本語"), ("ko", "한국어"), ("es", "Español"), ("pt-BR", "Português (Brasil)")]
-PAGES = ["index", "support", "privacy", "terms"]
+PAGES = ["index", "updates", "support", "privacy", "terms"]
 APP_STORE = "https://apps.apple.com/app/id6834292597"
 
 
@@ -17,7 +17,7 @@ def root(lang):
 
 def nav(t, lang, page):
     links = "".join(
-        f'\n      <a href="{p}.html"{" aria-current=\"page\"" if p == page else ""}>{t["nav"][p]}</a>' for p in ["support", "privacy", "terms"]
+        f'\n      <a href="{p}.html"{" aria-current=\"page\"" if p == page else ""}>{t["nav"][p]}</a>' for p in ["updates", "support", "privacy", "terms"]
     )
     options = "".join(
         f'\n          <option value="{root(lang)}{prefix(code)}{page}.html"{" selected" if code == lang else ""} lang="{code}">{name}</option>'
@@ -164,10 +164,10 @@ def page(t, lang, name):
 
 
 for code, _ in LANGS:
-    t = json.load(open(f"/tmp/claude/site/{code}.json", encoding="utf8"))
+    t = json.load(open(os.path.join(SITE, "source", f"{code}.json"), encoding="utf8"))
     folder = os.path.join(SITE, prefix(code))
     os.makedirs(folder, exist_ok=True)
     open(os.path.join(folder, "index.html"), "w", encoding="utf8").write(index(t, code))
-    for name in ["support", "privacy", "terms"]:
+    for name in PAGES[1:]:
         open(os.path.join(folder, f"{name}.html"), "w", encoding="utf8").write(page(t, code, name))
 print("built", len(LANGS), "languages")
